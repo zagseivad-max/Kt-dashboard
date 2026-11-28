@@ -515,7 +515,7 @@
 
         .tracker-header {
             text-align: center;
-            font-size: 1.275rem;
+            font-size: 1.2rem;
             color: var(--accent-gold);
             text-transform: uppercase;
             font-weight: bold;
@@ -523,13 +523,43 @@
             padding-bottom: 6px;
             display: flex;
             align-items: center;
-            justify-content: center;
-            gap: 8px;
+            justify-content: space-between;
+            gap: 6px;
         }
 
         .header-tracker-actions {
             display: flex;
             gap: 4px;
+            align-items: center;
+        }
+
+        .reset-match-btn {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            color: var(--text-light);
+            border-radius: 4px;
+            cursor: pointer;
+            height: 28px;
+            padding: 0 7px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            touch-action: manipulation;
+            transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+        }
+
+        .reset-match-btn:hover {
+            border-color: var(--accent-orange);
+            color: var(--accent-orange);
+        }
+
+        .reset-match-btn.armed {
+            border-color: var(--accent-orange);
+            background-color: var(--accent-orange);
+            color: #fff;
         }
 
         .player-action-btn {
@@ -538,13 +568,13 @@
             color: var(--accent-gold);
             border-radius: 4px;
             cursor: pointer;
-            width: 33px; 
-            height: 33px;
+            width: 28px; 
+            height: 28px;
             font-weight: bold;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.5rem;
+            font-size: 1.3rem;
             touch-action: manipulation;
         }
 
@@ -591,14 +621,27 @@
             min-width: 110px; 
         }
 
-        .player-title {
+        .player-title-input {
+            width: 100%;
             text-align: center;
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             color: var(--accent-gold);
             font-weight: bold;
             text-transform: uppercase;
-            padding-bottom: 2px;
+            background-color: rgba(0, 0, 0, 0.25);
+            border: 1px solid transparent;
             border-bottom: 1px dashed var(--border-color);
+            border-radius: 4px;
+            padding: 2px 4px;
+            outline: none;
+            user-select: text;
+        }
+
+        .player-title-input:hover,
+        .player-title-input:focus {
+            border-color: var(--accent-gold);
+            background-color: var(--bg-dark);
+            color: #fff;
         }
 
         .counter-box {
@@ -662,6 +705,35 @@
             border-color: var(--accent-gold);
             background-color: rgba(243, 156, 18, 0.18);
             color: var(--accent-gold);
+        }
+
+        /* INITIATIVE BONUS TOGGLE TILES */
+        .init-toggle-box {
+            width: 100%;
+            padding: 7px 6px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            background-color: var(--card-bg);
+            color: var(--text-dim);
+            font-size: 0.78rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+            touch-action: manipulation;
+        }
+
+        .init-toggle-box:hover {
+            border-color: #555;
+            color: var(--text-light);
+        }
+
+        .init-toggle-box.selected {
+            border: 2px solid var(--accent-cyan);
+            background-color: rgba(0, 229, 255, 0.16);
+            color: #fff;
         }
 
         /* TOTAL TILE CSS */
@@ -865,8 +937,9 @@
             
             <div class="tracker-content">
                 <div class="tracker-header">
-                    Match Tracker
+                    <span>Tracker</span>
                     <div class="header-tracker-actions">
+                        <button class="reset-match-btn" id="resetMatchBtn" onclick="handleResetClick()" title="Click once to arm, click again to reset match">Reset</button>
                         <button class="player-action-btn" id="removePlayerBtn" onclick="removePlayer()" title="Remove Player" style="display: none;">-</button>
                         <button class="player-action-btn" onclick="addPlayer()" title="Add Player">+</button>
                     </div>
@@ -1277,12 +1350,15 @@
             document.documentElement.style.fontSize = currentZoom + '%';
         }
 
-        // MATCH TRACKER STATE
+        // MATCH TRACKER STATE & STORAGE
+        const TRACKER_STORAGE_KEY = 'kt_dashboard_match_tracker_v1';
         let turnValue = 1;
         let playerCount = 2; // Defaults to 2
         const playerState = {};
         const BASE_COLUMN_WIDTH = 125; 
         const TRACKER_PADDING = 20;
+        let resetArmed = false;
+        let resetArmTimer = null;
 
         // TRACKER FIELDS CONFIGURATION
         const trackerFields = [
@@ -1294,6 +1370,128 @@
             { id: 'ap1', label: 'AP 1' },
             { id: 'ap2', label: 'AP 2' }
         ];
+
+        const initiativeBonusFields = [
+            { key: 'initReroll', label: 'Initiative Reroll' },
+            { key: 'initPlus1', label: 'Initiative +1' },
+            { key: 'initPlus2', label: 'Initiative +2' },
+            { key: 'initPlus3', label: 'Initiative +3' },
+            { key: 'initPlus4', label: 'Initiative +4' }
+        ];
+
+        function createDefaultPlayerState(playerNum) {
+            return {
+                name: `Player ${playerNum}`,
+                crit: 0,
+                tac: 0,
+                kill: 0,
+                killOpBonus: false,
+                cp: 0,
+                ap1: 0,
+                ap2: 0,
+                initReroll: false,
+                initPlus1: false,
+                initPlus2: false,
+                initPlus3: false,
+                initPlus4: false,
+                doubledOp: null,
+                enemyOps: 10,
+                enemyKills: 0
+            };
+        }
+
+        function saveTrackerState() {
+            try {
+                const payload = {
+                    turnValue,
+                    playerCount,
+                    playerState
+                };
+                localStorage.setItem(TRACKER_STORAGE_KEY, JSON.stringify(payload));
+            } catch (err) {
+                console.warn("Unable to save match tracker state:", err);
+            }
+        }
+
+        function loadTrackerState() {
+            try {
+                const raw = localStorage.getItem(TRACKER_STORAGE_KEY);
+                if (!raw) return false;
+                const parsed = JSON.parse(raw);
+                if (!parsed || typeof parsed !== 'object') return false;
+
+                if (typeof parsed.turnValue === 'number') {
+                    turnValue = Math.min(4, Math.max(1, parsed.turnValue));
+                }
+                if (typeof parsed.playerCount === 'number' && parsed.playerCount >= 2) {
+                    playerCount = parsed.playerCount;
+                }
+
+                for (let i = 1; i <= playerCount; i++) {
+                    const defaults = createDefaultPlayerState(i);
+                    const savedPlayer = parsed.playerState && parsed.playerState[i] ? parsed.playerState[i] : {};
+                    const rawName = typeof savedPlayer.name === 'string' ? savedPlayer.name.slice(0, 8) : defaults.name;
+                    playerState[i] = {
+                        ...defaults,
+                        ...savedPlayer,
+                        name: rawName
+                    };
+                }
+                return true;
+            } catch (err) {
+                console.warn("Unable to load match tracker state:", err);
+                return false;
+            }
+        }
+
+        function setResetArmed(armed) {
+            resetArmed = armed;
+            if (resetArmTimer) {
+                clearTimeout(resetArmTimer);
+                resetArmTimer = null;
+            }
+
+            const btn = document.getElementById('resetMatchBtn');
+            if (!btn) return;
+
+            if (armed) {
+                btn.textContent = 'Confirm?';
+                btn.classList.add('armed');
+                resetArmTimer = setTimeout(() => {
+                    setResetArmed(false);
+                }, 3000);
+            } else {
+                btn.textContent = 'Reset';
+                btn.classList.remove('armed');
+            }
+        }
+
+        function handleResetClick() {
+            if (!resetArmed) {
+                setResetArmed(true);
+                return;
+            }
+            resetMatchTracker();
+        }
+
+        function resetMatchTracker() {
+            setResetArmed(false);
+            turnValue = 1;
+            playerCount = 2;
+            Object.keys(playerState).forEach(k => delete playerState[k]);
+            initPlayers(playerCount);
+            document.getElementById('val-turn').innerText = turnValue;
+            updateLayout();
+            renderPlayers();
+            updateButtonVisibility();
+            saveTrackerState();
+        }
+
+        function updatePlayerName(playerNum, rawValue) {
+            if (!playerState[playerNum]) return;
+            playerState[playerNum].name = String(rawValue || '').slice(0, 8);
+            saveTrackerState();
+        }
 
         function normalizeArchetype(raw) {
             const cleaned = String(raw || '').trim().toLowerCase().replace(/\s+/g, ' ');
@@ -1352,10 +1550,15 @@
 
         // --- INIT ---
         window.onload = async function() {
-            initPlayers(playerCount);
+            const loaded = loadTrackerState();
+            if (!loaded) {
+                initPlayers(playerCount);
+            }
+            document.getElementById('val-turn').innerText = turnValue;
             updateLayout();
             renderPlayers();
             updateButtonVisibility();
+            saveTrackerState();
             await fetchFactionList();
         };
 
@@ -1405,20 +1608,15 @@
         function initPlayers(count) {
             for (let i = 1; i <= count; i++) {
                 if (!playerState[i]) {
-                    playerState[i] = { 
-                        crit: 0, 
-                        tac: 0, 
-                        kill: 0,
-                        killOpBonus: false,
-                        cp: 0, 
-                        ap1: 0, 
-                        ap2: 0, 
-                        doubledOp: null,
-                        enemyOps: 10,
-                        enemyKills: 0
-                    };
+                    playerState[i] = createDefaultPlayerState(i);
                 }
             }
+        }
+
+        function toggleInitiativeBonus(playerNum, key) {
+            playerState[playerNum][key] = !playerState[playerNum][key];
+            renderPlayers();
+            saveTrackerState();
         }
 
         function getEffectiveOpValue(playerNum, fieldId) {
@@ -1452,6 +1650,7 @@
             if (turnValue < 1) turnValue = 1;
             if (turnValue > 4) turnValue = 4;
             document.getElementById('val-turn').innerText = turnValue;
+            saveTrackerState();
         }
 
         function getPlayerTotal(playerNum) {
@@ -1474,11 +1673,13 @@
             playerState[playerNum][fieldId] = newVal;
             
             renderPlayers();
+            saveTrackerState();
         }
 
         function toggleKillOpBonus(playerNum) {
             playerState[playerNum].killOpBonus = !playerState[playerNum].killOpBonus;
             renderPlayers();
+            saveTrackerState();
         }
 
         function updateAutoKill(playerNum, type, change) {
@@ -1504,6 +1705,7 @@
             p.kill = grade;
             
             renderPlayers();
+            saveTrackerState();
         }
 
         function toggleDouble(playerNum, fieldId) {
@@ -1512,7 +1714,8 @@
             } else {
                 playerState[playerNum].doubledOp = fieldId; 
             }
-            renderPlayers(); 
+            renderPlayers();
+            saveTrackerState();
         }
 
         function addPlayer() {
@@ -1521,6 +1724,7 @@
             updateLayout();
             renderPlayers();
             updateButtonVisibility();
+            saveTrackerState();
             
             const tracker = document.getElementById('scoreTracker');
             if (tracker.classList.contains('collapsed')) {
@@ -1535,6 +1739,7 @@
                 updateLayout();
                 renderPlayers();
                 updateButtonVisibility();
+                saveTrackerState();
             }
         }
 
@@ -1547,14 +1752,31 @@
             }
         }
 
+        function escapeAttr(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/"/g, '&quot;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;');
+        }
+
         function renderPlayers() {
             const grid = document.getElementById('playersGrid');
             grid.innerHTML = '';
 
             for (let i = 1; i <= playerCount; i++) {
+                const currentName = escapeAttr(playerState[i].name ?? `Player ${i}`);
                 let colHtml = `
                 <div class="player-col">
-                    <div class="player-title">Player ${i}</div>`;
+                    <input
+                        type="text"
+                        class="player-title-input"
+                        maxlength="8"
+                        value="${currentName}"
+                        aria-label="Player ${i} name (max 8 characters)"
+                        title="Edit player name (up to 8 characters)"
+                        oninput="updatePlayerName(${i}, this.value)"
+                    />`;
                 
                 trackerFields.forEach(field => {
                     if (field.isTotal) {
@@ -1626,6 +1848,19 @@
                             </div>
                         </div>`;
                     }
+                });
+
+                initiativeBonusFields.forEach(initField => {
+                    const isSelected = Boolean(playerState[i][initField.key]);
+                    colHtml += `
+                    <button
+                        type="button"
+                        class="init-toggle-box ${isSelected ? 'selected' : ''}"
+                        aria-pressed="${isSelected}"
+                        onclick="toggleInitiativeBonus(${i}, '${initField.key}')"
+                    >
+                        ${initField.label}
+                    </button>`;
                 });
 
                 colHtml += `</div>`;
