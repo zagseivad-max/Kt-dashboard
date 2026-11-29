@@ -4,53 +4,24 @@
     "Seek & Destroy",
     "Security"
   ],
+  "operativeSelection": [
+    "5 DEATHWATCH operatives selected from the following list:",
+    "WATCH SERGEANT",
+    "AEGIS",
+    "BLADEMASTER",
+    "BOMBARD",
+    "BREACHER",
+    "DEMOLISHER",
+    "DISRUPTOR",
+    "GUNNER",
+    "HEADTAKER",
+    "HORDE-SLAYER",
+    "MARKSMAN",
+    "Your kill team can only include each operative on this list once, and can only include up to one GRAVIS operative."
+  ],
   "rules": [
     {
-      "id": "fac_kill_team_selection",
-      "category": "Faction Rules",
-      "title": "Operatives",
-      "subtitle": "Kill Team Selection",
-      "stats": null,
-      "weapons": null,
-      "rules": [
-        "5 DEATHWATCH operatives selected from the following list: WATCH SERGEANT, AEGIS, BLADEMASTER, BOMBARD, BREACHER, DEMOLISHER, DISRUPTOR, GUNNER, HEADTAKER, HORDE-SLAYER, MARKSMAN.",
-        "Your kill team can only include each operative on this list once, and can only include up to one GRAVIS operative."
-      ],
-      "keywords": null
-    },
-    {
-      "id": "fac_veteran_astartes",
-      "category": "Faction Rules",
-      "title": "Veteran Astartes",
-      "subtitle": "Faction Rule",
-      "stats": null,
-      "weapons": null,
-      "rules": [
-        "During each friendly DEATHWATCH operative's activation, it can perform either two Shoot actions or two Fight actions. If it's two Shoot actions and an auxiliary grenade launcher, frag cannon, heavy plasma incinerator, infernus heavy bolter, plasma pistol or stalker bolt rifle is selected for both, or if a melta bomb is selected for either, 1 additional AP must be spent for the second action.",
-        "Each friendly DEATHWATCH operative can counteract regardless of its order. Whenever it does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction."
-      ],
-      "keywords": null
-    },
-    {
-      "id": "fac_special_issue_ammunition",
-      "category": "Faction Rules",
-      "title": "Special Issue Ammunition",
-      "subtitle": "Faction Rule",
-      "stats": null,
-      "weapons": null,
-      "rules": [
-        "Once per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative's ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.",
-        "Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)",
-        "Devastating 1",
-        "Lethal 5+",
-        "Piercing Crits 1",
-        "Saturate",
-        "Severe"
-      ],
-      "keywords": null
-    },
-    {
-      "id": "op_deathwatch_watch_sergeant",
+      "id": "op_watch_sergeant",
       "category": "Operatives",
       "title": "Deathwatch Watch Sergeant",
       "subtitle": "Leader Operative",
@@ -90,7 +61,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, LEADER, WATCH SERGEANT"
     },
     {
-      "id": "op_deathwatch_aegis_veteran",
+      "id": "op_aegis_veteran",
       "category": "Operatives",
       "title": "Deathwatch Aegis Veteran",
       "subtitle": "Operative",
@@ -123,7 +94,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, AEGIS"
     },
     {
-      "id": "op_deathwatch_blademaster_veteran",
+      "id": "op_blademaster_veteran",
       "category": "Operatives",
       "title": "Deathwatch Blademaster Veteran",
       "subtitle": "Operative",
@@ -163,7 +134,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, BLADEMASTER"
     },
     {
-      "id": "op_deathwatch_bombard_veteran",
+      "id": "op_bombard_veteran",
       "category": "Operatives",
       "title": "Deathwatch Bombard Veteran",
       "subtitle": "Operative",
@@ -207,7 +178,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, GRAVIS, BOMBARD"
     },
     {
-      "id": "op_deathwatch_breacher_veteran",
+      "id": "op_breacher_veteran",
       "category": "Operatives",
       "title": "Deathwatch Breacher Veteran",
       "subtitle": "Operative",
@@ -258,7 +229,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, GRAVIS, BREACHER"
     },
     {
-      "id": "op_deathwatch_demolisher_veteran",
+      "id": "op_demolisher_veteran",
       "category": "Operatives",
       "title": "Deathwatch Demolisher Veteran",
       "subtitle": "Operative",
@@ -291,7 +262,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, DEMOLISHER"
     },
     {
-      "id": "op_deathwatch_disruptor_veteran",
+      "id": "op_disruptor_veteran",
       "category": "Operatives",
       "title": "Deathwatch Disruptor Veteran",
       "subtitle": "Operative",
@@ -324,7 +295,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, DISRUPTOR"
     },
     {
-      "id": "op_deathwatch_gunner_veteran",
+      "id": "op_gunner_veteran",
       "category": "Operatives",
       "title": "Deathwatch Gunner Veteran",
       "subtitle": "Operative",
@@ -368,7 +339,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, GUNNER"
     },
     {
-      "id": "op_deathwatch_headtaker_veteran",
+      "id": "op_headtaker_veteran",
       "category": "Operatives",
       "title": "Deathwatch Headtaker Veteran",
       "subtitle": "Operative",
@@ -401,7 +372,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, HEADTAKER"
     },
     {
-      "id": "op_deathwatch_horde_slayer_veteran",
+      "id": "op_horde_slayer_veteran",
       "category": "Operatives",
       "title": "Deathwatch Horde-Slayer Veteran",
       "subtitle": "Operative",
@@ -452,7 +423,7 @@
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, GRAVIS, HORDE-SLAYER"
     },
     {
-      "id": "op_deathwatch_marksman_veteran",
+      "id": "op_marksman_veteran",
       "category": "Operatives",
       "title": "Deathwatch Marksman Veteran",
       "subtitle": "Operative",
@@ -486,10 +457,34 @@
         }
       ],
       "rules": [
-        "<b>Vigilant Marksman:</b> This operative can perform the Guard action during its activation regardless of the killzone (see close quarters rules, Kill Team: Tomb World).",
-        "When using the close quarters rules, once per turning point, after this operative performs a free Shoot action on guard, it can immediately perform a free Guard action. However, if it does, it cannot counteract during that turning point (nor Guard twice if it's counteracted)."
+        "<b>Vigilant Marksman:</b> This operative can perform the Guard action during its activation regardless of the killzone (see close quarters rules, Kill Team: Tomb World). When using the close quarters rules, once per turning point, after this operative performs a free Shoot action on guard, it can immediately perform a free Guard action. However, if it does, it cannot counteract during that turning point (nor Guard twice if it's counteracted)."
       ],
       "keywords": "DEATHWATCH, IMPERIUM, ADEPTUS ASTARTES, MARKSMAN"
+    },
+    {
+      "id": "fac_veteran_astartes",
+      "category": "Faction Rules",
+      "title": "Veteran Astartes",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Veteran Astartes:</b> During each friendly DEATHWATCH operative's activation, it can perform either two Shoot actions or two Fight actions. If it's two Shoot actions and an auxiliary grenade launcher, frag cannon, heavy plasma incinerator, infernus heavy bolter, plasma pistol or stalker bolt rifle is selected for both, or if a melta bomb is selected for either, 1 additional AP must be spent for the second action.",
+        "Each friendly DEATHWATCH operative can counteract regardless of its order. Whenever it does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_special_issue_ammunition",
+      "category": "Faction Rules",
+      "title": "Special Issue Ammunition",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Special Issue Ammunition:</b> Once per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative's ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs: Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule); Devastating 1; Lethal 5+; Piercing Crits 1; Saturate; Severe."
+      ],
+      "keywords": null
     },
     {
       "id": "ploy_mission_tactics",
@@ -499,7 +494,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "Select Conceal or Engage. Whenever a friendly DEATHWATCH operative is shooting against, fighting against, or retaliating against an enemy operative that has that order, that friendly operative's weapons have the Balanced weapon rule."
+        "<b>Mission Tactics:</b> Select Conceal or Engage. Whenever a friendly DEATHWATCH operative is shooting against, fighting against, or retaliating against an enemy operative that has that order, that friendly operative's weapons have the Balanced weapon rule."
       ],
       "keywords": null
     },
@@ -511,7 +506,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "Whenever an operative is shooting a friendly DEATHWATCH operative that's wholly within your territory, you can re-roll one of your defence dice."
+        "<b>The Long Vigil:</b> Whenever an operative is shooting a friendly DEATHWATCH operative that's wholly within your territory, you can re-roll one of your defence dice."
       ],
       "keywords": null
     },
@@ -523,7 +518,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "Whenever a friendly DEATHWATCH operative is wholly within your opponent's territory, Normal Dmg of 4 or more inflicts 1 less damage on it."
+        "<b>The Shield That Slays:</b> Whenever a friendly DEATHWATCH operative is wholly within your opponent's territory, Normal Dmg of 4 or more inflicts 1 less damage on it."
       ],
       "keywords": null
     },
@@ -535,7 +530,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "You can ignore any changes to the stats of friendly DEATHWATCH operatives from being injured (including their weapons' stats)."
+        "<b>And They Shall Know No Fear:</b> You can ignore any changes to the stats of friendly DEATHWATCH operatives from being injured (including their weapons' stats)."
       ],
       "keywords": null
     },
@@ -547,7 +542,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it's shooting against, fighting against, or retaliating against an operative that doesn't have the CHAOS or IMPERIUM keyword. You can re-roll any of your attack dice."
+        "<b>Suffer Not The Alien:</b> Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it's shooting against, fighting against, or retaliating against an operative that doesn't have the CHAOS or IMPERIUM keyword. You can re-roll any of your attack dice."
       ],
       "keywords": null
     },
@@ -559,7 +554,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "Use this firefight ploy when a friendly DEATHWATCH operative is counteracting, before it performs any actions. You can change its order."
+        "<b>Auspicator Tracking:</b> Use this firefight ploy when a friendly DEATHWATCH operative is counteracting, before it performs any actions. You can change its order."
       ],
       "keywords": null
     },
@@ -571,7 +566,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "Use this firefight ploy when a friendly DEATHWATCH operative performs the Shoot action. Until the end of the activation/counteraction, its ranged weapons have the Saturate weapon rule and enemy operatives cannot be obscured."
+        "<b>Advanced Auspex Scan:</b> Use this firefight ploy when a friendly DEATHWATCH operative performs the Shoot action. Until the end of the activation/counteraction, its ranged weapons have the Saturate weapon rule and enemy operatives cannot be obscured."
       ],
       "keywords": null
     },
@@ -583,7 +578,7 @@
       "stats": null,
       "weapons": null,
       "rules": [
-        "Use this firefight ploy when an operative is shooting a friendly DEATHWATCH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead."
+        "<b>Transhuman Physiology:</b> Use this firefight ploy when an operative is shooting a friendly DEATHWATCH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead."
       ],
       "keywords": null
     },
@@ -591,11 +586,11 @@
       "id": "eq_digital_weapons",
       "category": "Faction Equipment",
       "title": "Digital Weapons",
-      "subtitle": "Faction Equipment",
+      "subtitle": "Equipment",
       "stats": null,
       "weapons": null,
       "rules": [
-        "Once per turning point, when a friendly DEATHWATCH operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence."
+        "<b>Digital Weapons:</b> Once per turning point, when a friendly DEATHWATCH operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence."
       ],
       "keywords": null
     },
@@ -603,11 +598,11 @@
       "id": "eq_scrutavore_servo_thrall",
       "category": "Faction Equipment",
       "title": "Scrutavore Servo-Thrall",
-      "subtitle": "Faction Equipment",
+      "subtitle": "Equipment",
       "stats": null,
       "weapons": null,
       "rules": [
-        "Once per turning point, during a friendly DEATHWATCH operative's activation, you can use this rule. If you do, during that activation, that operative can perform a mission action for 1 less AP.",
+        "<b>Scrutavore Servo-Thrall:</b> Once per turning point, during a friendly DEATHWATCH operative's activation, you can use this rule. If you do, during that activation, that operative can perform a mission action for 1 less AP.",
         "Having an enemy operative within its control range doesn't prevent that friendly operative from performing that mission action. However, in such an instance, after it does so, you and your opponent roll-off. If your opponent wins, you cannot use this equipment for the rest of the battle."
       ],
       "keywords": null
@@ -616,11 +611,11 @@
       "id": "eq_sanctus_v_bioscryer_cuffs",
       "category": "Faction Equipment",
       "title": "Sanctus-V Bioscryer Cuffs",
-      "subtitle": "Faction Equipment",
+      "subtitle": "Equipment",
       "stats": null,
       "weapons": null,
       "rules": [
-        "Once during each friendly DEATHWATCH operative's activation, before or after it performs an action, if it's not within control range of enemy operatives, you can use this rule. If you do, select one of the following: That friendly operative regains up to D3 lost wounds. Remove any changes to that friendly operative's APL stat. Remove one of the following tokens that friendly operative has (before that token's activation effects are resolved, if relevant): Neutron Fragment, Poison, Terrorchem."
+        "<b>Sanctus-V Bioscryer Cuffs:</b> Once during each friendly DEATHWATCH operative's activation, before or after it performs an action, if it's not within control range of enemy operatives, you can use this rule. If you do, select one of the following: That friendly operative regains up to D3 lost wounds. Remove any changes to that friendly operative's APL stat. Remove one of the following tokens that friendly operative has (before that token's activation effects are resolved, if relevant): Neutron Fragment, Poison, Terrorchem."
       ],
       "keywords": null
     },
@@ -628,11 +623,11 @@
       "id": "eq_ammunition_reserve",
       "category": "Faction Equipment",
       "title": "Ammunition Reserve",
-      "subtitle": "Faction Equipment",
+      "subtitle": "Equipment",
       "stats": null,
       "weapons": null,
       "rules": [
-        "Once per battle, you can use the Special Issue Ammunition faction rule for up to two Shoot actions during one turning point, but you must select different weapon rules for both uses. This takes precedence over the normal Special Issue Ammunition rules."
+        "<b>Ammunition Reserve:</b> Once per battle, you can use the Special Issue Ammunition faction rule for up to two Shoot actions during one turning point, but you must select different weapon rules for both uses. This takes precedence over the normal Special Issue Ammunition rules."
       ],
       "keywords": null
     }

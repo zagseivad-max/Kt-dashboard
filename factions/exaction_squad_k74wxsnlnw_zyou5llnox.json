@@ -1,0 +1,696 @@
+{
+  "factionName": "Exaction Squad",
+  "archetypes": [
+    "Security",
+    "Seek & Destroy"
+  ],
+  "operativeSelection": [
+    "1 EXACTION SQUAD PROCTOR-EXACTANT operative with one of the following options: Combat shotgun and repression baton; or Shotpistol and dominator maul & assault shield",
+    "10 EXACTION SQUAD operatives selected from the following list: CASTIGATOR, CHIRURGANT, LEASHMASTER, R-VR CYBER-MASTIFF, MALOCATOR, MARKSMAN, REVELATUM, SUBDUCTOR, VIGILANT, VOX-SIGNIFIER, or GUNNER with one of the following options (Grenade launcher and repression baton; Heavy stubber and repression baton; or Webber and repression baton)",
+    "Other than GUNNER, SUBDUCTOR and VIGILANT operatives, your kill team can only include each operative on this list once.",
+    "Your kill team can only include up to two GUNNER operatives (each must have a different option) and up to four SUBDUCTOR operatives."
+  ],
+  "rules": [
+    {
+      "id": "fac_marked_for_justice",
+      "category": "Faction Rules",
+      "title": "Marked for Justice",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "STRATEGIC GAMBIT. Select one enemy operative to be your mark for the turning point. Whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against your mark, that friendly operative's weapons have the Punishing weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_repress",
+      "category": "Faction Rules",
+      "title": "Repress",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Some weapons in this team’s rules have the Repress weapon rule below.",
+        "<b>*Repress</b>: Whenever this operative is using this weapon:\n• Each of your blocks can be allocated to block two unresolved successes (instead of one).\n• If this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_ruthless_efficiency",
+      "category": "Faction Rules",
+      "title": "Ruthless Efficiency",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you’re selecting a valid target, you can use this rule. If you do, having other friendly EXACTION SQUAD operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "op_proctor_exactant",
+      "category": "Operatives",
+      "title": "Arbites Proctor-Exactant",
+      "subtitle": "Leader Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "9"
+      },
+      "weapons": [
+        {
+          "name": "Combat shotgun (close range)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "4/4",
+          "rules": "Range 6\""
+        },
+        {
+          "name": "Combat shotgun (long range)",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "2/2",
+          "rules": "None"
+        },
+        {
+          "name": "Shotpistol",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "Dominator maul & assault shield",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Lethal 5+, Shock, Repress*"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "3+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>Assault Shield</b>: If this operative has a dominator maul & assault shield, it has a 3+ Save stat.",
+        "<b>Nuncio-aquila</b>:\n• Whenever an enemy operative is within 3\" of your Nuncio-aquila marker (or this operative if your Nuncio-aquila marker isn’t in the killzone), your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions.\n• Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of your Nuncio-aquila marker (or this operative if your Nuncio-aquila marker isn’t in the killzone). Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+        "<b>Deploy Nuncio-Aquila (0AP)</b>: If your Nuncio-aquila marker isn’t in the killzone, place it within 6\" horizontally of this operative; otherwise, move your Nuncio-aquila marker up to 6\" horizontally. If this operative is removed from the killzone, remove your Nuncio-aquila marker from the killzone. This operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, LEADER, PROCTOR-EXACTANT"
+    },
+    {
+      "id": "op_chirurgant",
+      "category": "Operatives",
+      "title": "Arbites Chirurgant",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Combat shotgun (close range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Range 6\""
+        },
+        {
+          "name": "Combat shotgun (long range)",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "2/2",
+          "rules": "None"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>Medic!</b>: The first time during each turning point that another friendly EXACTION SQUAD operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+        "<b>Medikit (1AP)</b>: Select one friendly EXACTION SQUAD operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, MEDIC, CHIRURGANT"
+    },
+    {
+      "id": "op_leashmaster",
+      "category": "Operatives",
+      "title": "Arbites Leashmaster",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Combat shotgun (close range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Range 6\""
+        },
+        {
+          "name": "Combat shotgun (long range)",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "2/2",
+          "rules": "None"
+        },
+        {
+          "name": "Shotpistol",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "3/3",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>Handler</b>: Whenever this operative is activated, you can activate a ready friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative at the same time. Complete their activations action by action in any order.",
+        "<b>Attack Pattern</b>: STRATEGIC GAMBIT in the first turning point. Select two of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for the battle:\n• Aggressive: Its melee weapons have the Relentless weapon rule.\n• Swift: Add 2\" to its Move stat.\n• Defensive: Improve its Save stat by 1.",
+        "<b>R-VR Command (0AP)</b>: Select one friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative and change one of its attack patterns."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, LEASHMASTER"
+    },
+    {
+      "id": "op_rvr_cyber_mastiff",
+      "category": "Operatives",
+      "title": "R-VR Cyber-Mastiff",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Mechanical bite",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "3/5",
+          "rules": "Lethal 5+"
+        }
+      ],
+      "rules": [
+        "<b>Beast</b>: This operative cannot perform any actions other than Apprehend, Charge, Dash, Fall Back, Fight, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren’t on its datacard.",
+        "<b>Apprehend (0AP)</b>: Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, R-VR CYBER-MASTIFF"
+    },
+    {
+      "id": "op_castigator",
+      "category": "Operatives",
+      "title": "Arbites Castigator",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Combat shotgun (close range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Range 6\""
+        },
+        {
+          "name": "Combat shotgun (long range)",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "2/2",
+          "rules": "None"
+        },
+        {
+          "name": "Excruciator maul",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "5/5",
+          "rules": "Rending, Shock"
+        }
+      ],
+      "rules": [
+        "<b>Engendered Focus</b>: You can ignore any changes to this operative’s stats (including its weapons’ stats, but excluding its Save stat).",
+        "<b>Zealous Dedication</b>: Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+        "<b>Castigator’s Arrest</b>: Whenever an enemy operative is within control range of this operative, if no other enemy operatives are within this operative’s control range, that enemy operative cannot perform the Fall Back action."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, CASTIGATOR"
+    },
+    {
+      "id": "op_gunner",
+      "category": "Operatives",
+      "title": "Arbites Gunner",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Grenade launcher",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "4/5",
+          "rules": "Piercing 1"
+        },
+        {
+          "name": "Heavy stubber (focused)",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "4/5",
+          "rules": "Heavy (Dash Only)"
+        },
+        {
+          "name": "Heavy stubber (sweeping)",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "4/5",
+          "rules": "Heavy (Dash Only), Torrent 1\""
+        },
+        {
+          "name": "Webber",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Range 12\", Severe, Stun"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, GUNNER"
+    },
+    {
+      "id": "op_malocator",
+      "category": "Operatives",
+      "title": "Arbites Malocator",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Combat shotgun (close range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Range 6\""
+        },
+        {
+          "name": "Combat shotgun (long range)",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "2/2",
+          "rules": "None"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>Acute Focus</b>: Once during each of this operative’s activations, it can perform the Pick Up Marker, Place Marker, Veriscant or a mission action for 1 less AP.",
+        "<b>Veriscant (1AP)</b>: Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Lethal 5+ and Severe weapon rules. This operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, MALOCATOR"
+    },
+    {
+      "id": "op_marksman",
+      "category": "Operatives",
+      "title": "Arbites Marksman",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Executioner shotgun (concealed)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "4/0",
+          "rules": "Devastating 4, Heavy, Silent, Concealed Position*"
+        },
+        {
+          "name": "Executioner shotgun (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "None"
+        },
+        {
+          "name": "Executioner shotgun (stationary)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "4/0",
+          "rules": "Devastating 4, Heavy"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>*Concealed Position</b>: This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+        "<b>Optics (1AP)</b>: Until the start of this operative’s next activation:\n• The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule.\n• Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, MARKSMAN"
+    },
+    {
+      "id": "op_revelatum",
+      "category": "Operatives",
+      "title": "Arbites Revelatum",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Scoped shotpistol (short range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Range 8\", Lethal 5+"
+        },
+        {
+          "name": "Scoped shotpistol (long range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "None"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>First in the Field</b>: STRATEGIC GAMBIT in the first turning point. If this operative is wholly within your drop zone, it can immediately perform a free Reposition action.",
+        "<b>Spot (1AP)</b>: SUPPORT. Select one enemy operative visible to and within 8\" of this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting that enemy operative, you can use this effect. If you do:\n• That friendly operative’s ranged weapons have the Seek Light weapon rule.\n• That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, REVELATUM"
+    },
+    {
+      "id": "op_subductor",
+      "category": "Operatives",
+      "title": "Arbites Subductor",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Shotpistol",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "3/3",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "Shock maul & assault shield",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "4/4",
+          "rules": "Shock, Repress*"
+        }
+      ],
+      "rules": [
+        "<b>Stubborn Subjugator</b>: You can ignore any changes to the Hit stat of this operative’s melee weapons."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, SUBDUCTOR"
+    },
+    {
+      "id": "op_vigilant",
+      "category": "Operatives",
+      "title": "Arbites Vigilant",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Combat shotgun (close range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Range 6\""
+        },
+        {
+          "name": "Combat shotgun (long range)",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "2/2",
+          "rules": "None"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>Close Quarters Vigilance</b>: This operative can perform the Shoot action (excluding Guard) while within control range of an enemy operative, but only if it hasn’t performed the Charge action during the activation, or if it’s a counteraction. Note this operative isn’t restricted from performing the Charge action after performing the Shoot action."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, VIGILANT"
+    },
+    {
+      "id": "op_vox_signifier",
+      "category": "Operatives",
+      "title": "Arbites Vox-Signifier",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "8"
+      },
+      "weapons": [
+        {
+          "name": "Combat shotgun (close range)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Range 6\""
+        },
+        {
+          "name": "Combat shotgun (long range)",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "2/2",
+          "rules": "None"
+        },
+        {
+          "name": "Repression baton",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": "None"
+        }
+      ],
+      "rules": [
+        "<b>Signal (1AP)</b>: SUPPORT. Select one other friendly EXACTION SQUAD operative visible to this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "EXACTION SQUAD, IMPERIUM, ADEPTUS ARBITES, VOX-SIGNIFIER"
+    },
+    {
+      "id": "ploy_inviolate_jurisdiction",
+      "category": "Strategy Ploys",
+      "title": "Inviolate Jurisdiction",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an operative is shooting a friendly EXACTION SQUAD operative that’s within 2\" of an objective marker or an enemy operative, you can re-roll one of your defence dice."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_dispense_justice",
+      "category": "Strategy Ploys",
+      "title": "Dispense Justice",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever a friendly EXACTION SQUAD operative is fighting or retaliating, if it hasn’t moved more than its Move stat during the activation, or if it's a counteraction, its melee weapons have the Ceaseless weapon rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_guilt_reveals_itself",
+      "category": "Strategy Ploys",
+      "title": "Guilt Reveals Itself",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever you’re selecting a valid target for a friendly EXACTION SQUAD operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\"). While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any), unless the friendly EXACTION SQUAD operative is within 2\" as normal."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_terminal_decree",
+      "category": "Strategy Ploys",
+      "title": "Terminal Decree",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever a friendly EXACTION SQUAD operative is shooting an enemy operative within 6\" of it, or whenever a friendly EXACTION SQUAD GUNNER operative is shooting, that friendly operative’s ranged weapons have the Balanced weapon rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_exact_punishment",
+      "category": "Firefight Ploys",
+      "title": "Exact Punishment",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy after an enemy operative shoots against or fights against a friendly EXACTION SQUAD operative within 6\" of it, and that friendly operative isn’t incapacitated as a result. That friendly operative can immediately perform either a free Shoot or a free Fight action, but you cannot select any other enemy operative as a valid target or to fight against during that action (note that secondary targets from the Blast weapon rule can still be targeted)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_brutal_backup",
+      "category": "Firefight Ploys",
+      "title": "Brutal Backup",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy during a friendly EXACTION SQUAD operative’s activation, before or after it performs an action. Select one enemy operative within its control range. One other friendly EXACTION SQUAD operative can immediately perform a free Fight action, but you cannot select any other enemy operative to fight against during that action."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_long_arm_of_the_emperors_law",
+      "category": "Firefight Ploys",
+      "title": "Long Arm of the Emperor's Law",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a weapon with the Range x weapon rule (excluding frag or krak grenade). Until the end of that action, add 3\" to x."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_execution_order",
+      "category": "Firefight Ploys",
+      "title": "Execution Order",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when an enemy operative performs a mission action (excluding Breach and Operate Hatch). Alternatively, use it at the end of the Firefight phase and select one enemy operative that controls an objective marker.",
+        "In either case, the next time your opponent would activate that enemy operative, you can interrupt that activation and activate a ready friendly EXACTION SQUAD operative. If you do, during that activation, that friendly operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, that friendly operative’s activation is cancelled).",
+        "After completing that friendly operative’s activation, continue that enemy operative’s activation (if possible). You cannot use this ploy again until that enemy operative is activated or incapacitated."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_reinforced_mirror_visor",
+      "category": "Faction Equipment",
+      "title": "Reinforced Mirror-Visor",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "You can ignore any changes to the APL stat of friendly EXACTION SQUAD operatives, and they aren’t affected by enemy operatives’ Shock weapon rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_manacles",
+      "category": "Faction Equipment",
+      "title": "Manacles",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly EXACTION SQUAD operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation/counteraction (no AP are spent on it), and you cannot use this rule again during this turning point."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_strobing_phosphor_lumen",
+      "category": "Faction Equipment",
+      "title": "Strobing Phosphor-Lumen",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly EXACTION SQUAD operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_special_issue_shells",
+      "category": "Faction Equipment",
+      "title": "Special Issue Shells",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Up to twice per turning point, when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a combat shotgun, executioner shotgun, scoped shotpistol or shotpistol, you can use this rule. If you do, select one of the following weapon rules for that weapon to have until the end of that action:\n• Saturate.\n• Piercing 1, but only if the target has a Save stat of 3+ or better.\n• Torrent 1\", but you cannot select more than one secondary target."
+      ],
+      "keywords": null
+    }
+  ]
+}
