@@ -159,6 +159,14 @@
     {
       "name": "Exodite Dragon Masters",
       "path": "factions/exodite_dragon_masters_nizemjb7i0_ik2qzzceww.json"
+    },
+    {
+      "name": "Brood Brothers",
+      "path": "factions/brood_brothers_erpd2tlq1v_bk2yae2msr.json"
+    },
+    {
+      "name": "Chaos Cult",
+      "path": "factions/chaos_cult_dvssv655ai_x7y0cwumij.json"
     }
   ]
 }
