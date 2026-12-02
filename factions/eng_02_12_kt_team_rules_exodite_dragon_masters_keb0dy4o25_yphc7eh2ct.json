@@ -1,0 +1,553 @@
+{
+  "factionName": "Exodite Dragon Masters",
+  "archetypes": [
+    "Recon",
+    "Seek & Destroy"
+  ],
+  "operativeSelection": [
+    "1 EXODITE DRAGON MASTER CLANBLADE operative",
+    "1 EXODITE DRAGON MASTER LEYSTALKER operative",
+    "1 EXODITE DRAGON MASTER STONESINGER operative",
+    "2 EXODITE DRAGON MASTER DRAKOLITHE operatives"
+  ],
+  "rules": [
+    {
+      "id": "op_dragon_master_clanblade",
+      "category": "Operatives",
+      "title": "Dragon Master Clanblade",
+      "subtitle": "Clanblade Operative",
+      "stats": {
+        "APL": "4",
+        "Move": "12\"",
+        "Save": "3+",
+        "Wounds": "24"
+      },
+      "weapons": [
+        {
+          "name": "Solar carbine",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 1"
+        },
+        {
+          "name": "Drakesteed fangs & talons",
+          "atk": "6",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Brutal"
+        },
+        {
+          "name": "Moonblades",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/6",
+          "rules": "Lethal 5+"
+        }
+      ],
+      "rules": [
+        "<b>Scaleshield:</b> Whenever an operative is shooting this operative, and no attack dice are retained as critical successes, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+        "<b>Clanblade Upgrades:</b> When this operative is selected for the battle, select up to two different Clanblade Upgrade rules (see Faction Rules) to be added to its datacard for the battle."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, AELDARI, MOUNTED, CLANBLADE"
+    },
+    {
+      "id": "op_dragon_master_leystalker",
+      "category": "Operatives",
+      "title": "Dragon Master Leystalker",
+      "subtitle": "Leystalker Operative",
+      "stats": {
+        "APL": "4",
+        "Move": "12\"",
+        "Save": "3+",
+        "Wounds": "24"
+      },
+      "weapons": [
+        {
+          "name": "Long rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 1"
+        },
+        {
+          "name": "Long rifle (stationary)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Aimed*"
+        },
+        {
+          "name": "Drakesteed fangs & talons",
+          "atk": "6",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Brutal"
+        },
+        {
+          "name": "Hunting blade",
+          "atk": "3",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Lethal 5+"
+        }
+      ],
+      "rules": [
+        "<b>*Aimed:</b> This operative cannot use this weapon during an activation in which it moved more than 3\", and it cannot move more than 3\" during an activation in which it used this weapon. This weapon rule has no effect on preventing the Guard action.",
+        "<b>Implacable Darkscale:</b> You can ignore any changes to this operative’s drakesteed fangs & talons weapon’s Hit stat from being injured.",
+        "<b>Leystalker Upgrades:</b> When this operative is selected for the battle, select up to two different Leystalker Upgrade rules (see Faction Rules) to be added to its datacard for the battle."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, AELDARI, MOUNTED, LEYSTALKER"
+    },
+    {
+      "id": "op_dragon_master_stonesinger",
+      "category": "Operatives",
+      "title": "Dragon Master Stonesinger",
+      "subtitle": "Stonesinger Operative",
+      "stats": {
+        "APL": "4",
+        "Move": "12\"",
+        "Save": "3+",
+        "Wounds": "24"
+      },
+      "weapons": [
+        {
+          "name": "Solar carbine",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 1"
+        },
+        {
+          "name": "Venomcrest spit",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Range 8\", Severe, Torrent 2\""
+        },
+        {
+          "name": "Drakesteed fangs & talons",
+          "atk": "6",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Brutal"
+        },
+        {
+          "name": "Stone stave",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "PSYCHIC, Lethal 5+, Shock, Stun"
+        }
+      ],
+      "rules": [
+        "<b>Song of Renewal (1AP):</b> PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. That operative regains up to 2D3 lost wounds. Alternatively, each friendly EXODITE DRAGON MASTER operative can regain up to D3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+        "<b>Stonesinger Upgrades:</b> When this operative is selected for the battle, select up to two different Stonesinger Upgrade rules (see Faction Rules) to be added to its datacard for the battle."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, AELDARI, MOUNTED, PSYKER, STONESINGER"
+    },
+    {
+      "id": "op_drakolithe",
+      "category": "Operatives",
+      "title": "Drakolithe",
+      "subtitle": "Drakolithe Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "8\"",
+        "Save": "5+",
+        "Wounds": "7"
+      },
+      "weapons": [
+        {
+          "name": "Fangs & talons",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Rending"
+        }
+      ],
+      "rules": [
+        "<b>Preternatural Evasion:</b> Whenever this operative performs the Charge, Fall Back or Reposition action, if it ends that action more than 2\" from its previous location, it has SPEED 4+; if it ends more than 5\" from its previous location, it has SPEED 7+ instead. Whenever this operative ends its activation, if it didn't gain SPEED 4+ or SPEED 7+ during that activation, it has SPEED 3-. Note that it's the distance from the previous location, not the distance moved (in other words it cannot just circle back to its previous location and gain high SPEED).",
+        "<b>Beast:</b> This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Guard, Pick Up Marker, Place Marker, Reposition and mission actions. This operative cannot perform the Pick Up Marker, Place Marker or mission actions unless there's a friendly LEYSTALKER operative that isn't incapacitated. It cannot use any weapons that aren’t on its datacard."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, AELDARI, DRAKOLITHE"
+    },
+    {
+      "id": "fac_drakesteed_agility",
+      "category": "Faction Rules",
+      "title": "Drakesteed Agility",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "EXODITE DRAGON MASTER MOUNTED operatives cannot perform the Charge, Dash, Fall Back or Reposition actions; instead they can perform the Sprint and Turn unique actions.",
+        "<b>Sprint (0AP):</b> Move the active operative to a location it can be placed. This must be directly forwards or backwards in one or more straight-line increments, and increments are always rounded up to the nearest inch. It cannot move more than 9\" forwards or 3\" backwards per activation, and it cannot move more than 12\" per turning point. Before or after one of the increments, you can pivot the active operative up to 45°. This doesn’t use any of its movement allowance, and it can then continue its movement with any remaining move distance. The active operative cannot climb or finish the move on Vantage terrain higher than 2\" from the killzone floor. It can move through operatives and it treats terrain parts less than 2\" tall as Accessible terrain. Whenever it moves through an equipment terrain feature, remove that terrain feature from the battle. An operative cannot perform this action while counteracting. For the purposes of your opponent's rules, mission rules and killzone rules, this action is treated as the Reposition action, or the Charge action if the active operative ends the action within control range of an enemy operative. An operative cannot perform this action while it has a Conceal order if it would end the action within control range of an enemy operative.",
+        "<b>Turn (1AP):</b> Pivot the active operative up to 45°. This doesn’t use any of its movement allowance. An operative cannot perform this action while counteracting. For the purposes of your opponent's rules, mission rules and killzone rules, this action is treated as the Dash action, or the Charge action if the active operative ends the action within control range of an enemy operative. An operative cannot perform this action while it has a Conceal order if it would end the action within control range of an enemy operative."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_draconic_cavalry_tactics",
+      "category": "Faction Rules",
+      "title": "Draconic Cavalry Tactics",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "When setting up an EXODITE DRAGON MASTER kill team before the battle, the first third of your kill team must be friendly DRAKOLITHE operatives set up as normal. Each friendly EXODITE DRAGON MASTER MOUNTED operative thereafter must be set up in reserve: place it to one side instead of in the killzone.",
+        "In the first Firefight phase, each friendly EXODITE DRAGON MASTER MOUNTED operative set up in reserve is activated as normal. When it is, set it up in a location it can be placed on the killzone floor with its base touching your killzone edge (it’s no longer in reserve). The operative is treated as performing the Turn action (spend the AP accordingly), then continue its activation as normal.",
+        "Each friendly EXODITE DRAGON MASTER MOUNTED operative is activated twice per turning point (it’s only expended after the second activation). You cannot spend more than 3AP for it per activation, or more than its APL stat per turning point.",
+        "Each friendly EXODITE DRAGON MASTER MOUNTED operative cannot be in cover from or obscured by Light terrain, terrain parts less than 2\" tall or terrain that's not wholly intervening. Whenever a friendly EXODITE DRAGON MASTER MOUNTED operative would perform the Fight action, the distance requirements of its control range can be changed to 1\" horizontally and 4\" vertically until the end of that action."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_mercurial_speed",
+      "category": "Faction Rules",
+      "title": "Mercurial Speed",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Each friendly EXODITE DRAGON MASTER operative has a SPEED that has three levels: SPEED 3-, SPEED 4+ and SPEED 7+. An operative can only have one SPEED level at a time, and it starts the battle with SPEED 3-.",
+        "An EXODITE DRAGON MASTER MOUNTED operative has SPEED 3- if either of the following are true: It ends the Sprint action and it either moved backwards or less than 4\" forwards, or it ends its activation without performing the Sprint action.",
+        "An EXODITE DRAGON MASTER MOUNTED operative has SPEED 4+ if it ends the Sprint action and moved 4\" or more during that action, or SPEED 7+ instead if it moved 7\" or more during that action.",
+        "Whenever an operative is shooting a friendly EXODITE DRAGON MASTER operative, if that friendly operative has SPEED 4+, you can retain one of your defence dice as a normal success without rolling it; if it has SPEED 7+, you can retain one as a critical success instead.",
+        "EXODITE DRAGON MASTER DRAKOLITHE operatives' SPEED changes as described on their datacard."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_moonsong_cull",
+      "category": "Faction Rules",
+      "title": "Moonsong Cull",
+      "subtitle": "Clanblade Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once during each of this operative’s activations, after it’s performed the Sprint action forwards and incapacitated an enemy operative during the Fight action, if it’s no longer within control range of enemy operatives, you can use this rule. If you do, it can immediately perform a free Sprint action forwards using any remaining move distance it had from that first Sprint action, but it cannot pivot during that free action. That operative can perform two Sprint actions during its activation to do so, and its SPEED is measured by the distance moved during both Sprint actions combined. The operative cannot have performed any other actions between those actions."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, CLANBLADE UPGRADE"
+    },
+    {
+      "id": "fac_spectral_nimbus",
+      "category": "Faction Rules",
+      "title": "Spectral Nimbus",
+      "subtitle": "Clanblade Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when this operative is fighting or retaliating, after your opponent rolls their attack dice, but before re-rolls, you can use this rule. If you do, your opponent cannot retain attack dice results of less than 6 as critical successes during that sequence (e.g. as a result of the Lethal, Rending or Severe weapon rules)."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, CLANBLADE UPGRADE"
+    },
+    {
+      "id": "fac_focused_reflection",
+      "category": "Faction Rules",
+      "title": "Focused Reflection",
+      "subtitle": "Clanblade Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an enemy operative is shooting this operative while within 6\" of it, if you allocate one or more critical successes to block your opponent’s attack dice, you can use this rule. If you do, after the action, before incapacitated operatives are removed (including this one, if relevant), inflict 1 damage on that enemy operative for each critical success allocated this way."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, CLANBLADE UPGRADE"
+    },
+    {
+      "id": "fac_speartip_of_the_clan",
+      "category": "Faction Rules",
+      "title": "Speartip Of The Clan",
+      "subtitle": "Clanblade Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever this operative is fighting: If it has SPEED 4+, the first time you strike with a normal success during that sequence, inflict 1 additional damage. If it has SPEED 7+, add 1 to the Normal Dmg stat of melee weapons on its datacard."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, CLANBLADE UPGRADE"
+    },
+    {
+      "id": "fac_bladed_stance",
+      "category": "Faction Rules",
+      "title": "Bladed Stance",
+      "subtitle": "Clanblade Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever this operative is fighting or retaliating with its moonblades, you can resolve one of your successes before the normal order. If you do, that success must be used to block."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, CLANBLADE UPGRADE"
+    },
+    {
+      "id": "fac_nomad_executioner",
+      "category": "Faction Rules",
+      "title": "Nomad Executioner",
+      "subtitle": "Leystalker Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever this operative is performing the Sprint action, it can perform the Shoot action during that action (it must do so in a location it can be placed, and any remaining move distance it had from that Sprint action can be used after it does so). Note that as the Shoot action occurs before the Sprint action ends, for that Shoot action, this operative’s SPEED is whatever it had before beginning the Sprint action."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, LEYSTALKER UPGRADE"
+    },
+    {
+      "id": "fac_elusive_phantasm",
+      "category": "Faction Rules",
+      "title": "Elusive Phantasm",
+      "subtitle": "Leystalker Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "At the end of each Firefight phase, if this operative isn’t within control range of enemy operatives, it can perform a free Sprint or Turn action, but it cannot move more than 3\" during that action and its SPEED remains the same. Note that it must still have the necessary amount of movement allowance remaining this turning point."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, LEYSTALKER UPGRADE"
+    },
+    {
+      "id": "fac_fated_shot",
+      "category": "Faction Rules",
+      "title": "Fated Shot",
+      "subtitle": "Leystalker Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when this operative performs the Shoot action and you select a profile of its long rifle, you can use this rule. If you do, select one of the following rules for it to have until the end of that sequence: Enemy operatives cannot be obscured. Having other friendly EXODITE DRAGON MASTER operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected as a valid target."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, LEYSTALKER UPGRADE"
+    },
+    {
+      "id": "fac_nexus_sentinel",
+      "category": "Faction Rules",
+      "title": "Nexus Sentinel",
+      "subtitle": "Leystalker Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, this operative can perform the Guard action during its activation regardless of the killzone if it has SPEED 3- (see close quarters rules, Kill Team Core Book). Whenever this operative performs a point-blank shot as a result of the Guard action, don’t worsen the Hit stat of its weapons as a result of performing a point-blank shot."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, LEYSTALKER UPGRADE"
+    },
+    {
+      "id": "fac_gloaming_mantle",
+      "category": "Faction Rules",
+      "title": "Gloaming Mantle",
+      "subtitle": "Leystalker Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an operative is shooting this operative from more than 8\" away, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it; if you can retain any cover saves, you can retain one cover save as a critical success instead."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, LEYSTALKER UPGRADE"
+    },
+    {
+      "id": "fac_wails_of_the_world",
+      "category": "Faction Rules",
+      "title": "Wails Of The World",
+      "subtitle": "Stonesinger Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Wails of the World (1AP):</b> PSYCHIC. Select one enemy operative visible to this operative. Subtract 2\" from the Move stat of that operative and each other enemy operative within 2\" of it until the end of their next activations respectively (this isn’t cumulative with being injured). MOUNTED operatives are unaffected. Roll 2D3 separately for each of those operatives: inflict damage on that operative equal to the difference between the result and their new Move stat (this takes precedence over stats not changing during an action). MOUNTED operatives are unaffected. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STONESINGER UPGRADE"
+    },
+    {
+      "id": "fac_cleansing_of_the_pale_moon",
+      "category": "Faction Rules",
+      "title": "Cleansing Of The Pale Moon",
+      "subtitle": "Stonesinger Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Cleansing of the Pale Moon (1AP):</b> PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. Remove one rules effect or stat change your opponent has applied to it (e.g. Poison token, -1APL, cannot be activated or perform actions, etc.) This cannot allow it to regain lost wounds, remove mission pack rules or ignore the effects of being injured. This operative cannot perform this action while within control range of an enemy operative. Note that unlike this operative's other unique action upgrades, it can perform this action more than once per turning point."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STONESINGER UPGRADE"
+    },
+    {
+      "id": "fac_sow_the_seeds",
+      "category": "Faction Rules",
+      "title": "Sow The Seeds",
+      "subtitle": "Stonesinger Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, during this operative’s activation, before or after it performs an action, you can use this rule. If you do, select one objective marker it controls. Until this operative is incapacitated, until you use this rule again or until an enemy operative controls that marker (whichever comes first), this operative is treated as contesting that marker with an APL of 1 and controlling it for the purposes of mission actions and victory conditions (even if it’s not within this operative’s control range). Note that this could allow this operative to perform a mission action that would require it to control that marker."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STONESINGER UPGRADE"
+    },
+    {
+      "id": "fac_winds_grace",
+      "category": "Faction Rules",
+      "title": "Wind’s Grace",
+      "subtitle": "Stonesinger Upgrade",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Wind’s Grace (1AP):</b> PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. Until the start of this operative’s first activation in the next turning point, until it’s incapacitated or until it performs this action again (whichever comes first), that selected operative’s SPEED is one higher (i.e. if it would have SPEED 3-, it has SPEED 4+; if it would have SPEED 4+, it has SPEED 7+). This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STONESINGER UPGRADE"
+    },
+    {
+      "id": "fac_earthen_wrath",
+      "category": "Faction Rules",
+      "title": "Earthen Wrath",
+      "subtitle": "Stonesinger Upgrade",
+      "stats": null,
+      "weapons": [
+        {
+          "name": "Earthen Wrath",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/3",
+          "rules": "Devastating 2, Saturate, Earthen Wrath*"
+        }
+      ],
+      "rules": [
+        "This operative has the Earthen Wrath ranged weapon profile. *Earthen Wrath: If the target is in cover, this weapon has the Lethal 5+ weapon rule."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STONESINGER UPGRADE"
+    },
+    {
+      "id": "ploy_wind_swift_precision",
+      "category": "Strategy Ploys",
+      "title": "Wind-Swift Precision",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever a friendly EXODITE DRAGON MASTER operative is shooting, if it has SPEED 4+, its ranged weapons have the Balanced weapon rule."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STRATEGY PLOY"
+    },
+    {
+      "id": "ploy_draconic_fury",
+      "category": "Strategy Ploys",
+      "title": "Draconic Fury",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever a friendly EXODITE DRAGON MASTER operative is fighting: If it has SPEED 4+, its melee weapons have the Balanced weapon rule. If it has SPEED 7+, its melee weapons have the Ceaseless weapon rule."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STRATEGY PLOY"
+    },
+    {
+      "id": "ploy_sinuous_flux",
+      "category": "Strategy Ploys",
+      "title": "Sinuous Flux",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an enemy operative is shooting a friendly EXODITE DRAGON MASTER operative more than 6\" from it, if that friendly operative has SPEED 4+ or SPEED 7+, your opponent cannot re-roll their attack dice."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STRATEGY PLOY"
+    },
+    {
+      "id": "ploy_ride_them_down",
+      "category": "Strategy Ploys",
+      "title": "Ride Them Down",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once during each friendly EXODITE DRAGON MASTER MOUNTED operative’s activation, whenever it ends its move during the Sprint action: If it moved 4\" or more during that action, you can inflict 1 damage on one enemy operative within its control range. If it moved 7\" or more during that action, or it's a CLANBLADE operative, you can inflict D3 damage on one enemy operative within its control range instead."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, STRATEGY PLOY"
+    },
+    {
+      "id": "ploy_survivalist_spirit",
+      "category": "Firefight Ploys",
+      "title": "Survivalist Spirit",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy during a friendly EXODITE DRAGON MASTER MOUNTED operative’s activation or counteraction, before or after it performs an action. Until the start of its next activation, you can ignore any changes to that operative's weapon stats from being injured."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FIREFIGHT PLOY"
+    },
+    {
+      "id": "ploy_leap",
+      "category": "Firefight Ploys",
+      "title": "Leap",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\" horizontally of its original location. This distance cannot be measured through terrain features more than 2\" tall, and that operative cannot be set up on Vantage terrain higher than 2\" from the killzone floor. That operative is treated as having moved 4\" for the purposes of its movement allowance and has SPEED 3-."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FIREFIGHT PLOY"
+    },
+    {
+      "id": "ploy_feral_hunger",
+      "category": "Firefight Ploys",
+      "title": "Feral Hunger",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy after rolling your attack dice for a friendly EXODITE DRAGON MASTER operative, if it’s fighting against a wounded enemy operative with its Drakesteed fangs & talons or fangs & talons. You can re-roll any of your attack dice."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FIREFIGHT PLOY"
+    },
+    {
+      "id": "ploy_riding_mastery",
+      "category": "Firefight Ploys",
+      "title": "Riding Mastery",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action during its activation. During that action, that operative can perform the Pick Up Marker, Place Marker or a mission action (you can determine control during that action to do so), and any remaining move distance it had from that Sprint action can be used after it does so."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FIREFIGHT PLOY"
+    },
+    {
+      "id": "eq_dragonscale_mesh",
+      "category": "Faction Equipment",
+      "title": "Dragonscale Mesh",
+      "subtitle": "Faction Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when an operative is shooting a friendly EXODITE DRAGON MASTER MOUNTED operative, in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FACTION EQUIPMENT"
+    },
+    {
+      "id": "eq_clan_talismans",
+      "category": "Faction Equipment",
+      "title": "Clan Talismans",
+      "subtitle": "Faction Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when a friendly EXODITE DRAGON MASTER MOUNTED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FACTION EQUIPMENT"
+    },
+    {
+      "id": "eq_lileathan_crystal_matrices",
+      "category": "Faction Equipment",
+      "title": "Lileathan Crystal Matrices",
+      "subtitle": "Faction Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when a friendly EXODITE DRAGON MASTER operative is performing the Shoot action and you select a solar carbine or a profile of its long rifle, you can use this rule. If you do, until the end of that activation, that weapon has the Piercing 1 weapon rule."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FACTION EQUIPMENT"
+    },
+    {
+      "id": "eq_spirit_stones",
+      "category": "Faction Equipment",
+      "title": "Spirit Stones",
+      "subtitle": "Faction Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever a friendly EXODITE DRAGON MASTER MOUNTED operative is incapacitated, you gain 1CP."
+      ],
+      "keywords": "EXODITE DRAGON MASTER, FACTION EQUIPMENT"
+    }
+  ]
+}

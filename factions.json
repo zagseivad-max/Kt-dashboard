@@ -207,6 +207,18 @@
     {
       "name": "Inquisitorial Agents",
       "path": "factions/eng_02_12_kt_team_rules_inquisitorial_agents.json"
+    },
+    {
+      "name": "Celestian Insidiants",
+      "path": "factions/eng_02_12_kt_team_rules_celestian_insidiants_u9semoghkr_rkv7lkdmaf.json"
+    },
+    {
+      "name": "Deathwatch",
+      "path": "factions/eng_02_12_kt_team_rules_deathwatch_qxpeepdfhx_ztib6txakz.json"
+    },
+    {
+      "name": "Exodite Dragon Masters",
+      "path": "factions/eng_02_12_kt_team_rules_exodite_dragon_masters_keb0dy4o25_yphc7eh2ct.json"
     }
   ]
 }
