@@ -175,6 +175,18 @@
     {
       "name": "Celestian Insidiants",
       "path": "factions/celestian_insidiants_2wtrtziyjq_qp4yglgiek.json"
+    },
+    {
+      "name": "Hierotek Circle",
+      "path": "factions/hierotek_circle_hvibgju874_tpilpli4bp.json"
+    },
+    {
+      "name": "Murderwing",
+      "path": "factions/murderwing_zxllmaqp3f_lgnyy66vvq.json"
+    },
+    {
+      "name": "Pathfinders",
+      "path": "factions/pathfinders_ug3fvofagp_lttqfgjtmo.json"
     }
   ]
 }
