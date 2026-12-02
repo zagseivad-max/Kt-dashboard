@@ -1312,6 +1312,14 @@
             saveCheckpointsState();
         }
 
+        function clearGameCheckpoints() {
+            checkpointSections.game.forEach(item => {
+                delete completedCheckpoints[item.id];
+            });
+            renderCheckpoints();
+            saveCheckpointsState();
+        }
+
         function clearAllCheckpoints() {
             completedCheckpoints = {};
             renderCheckpoints();
@@ -2014,11 +2022,16 @@
         }
 
         function updateTurn(change) {
+            const prevTurn = turnValue;
             turnValue += change;
             if (turnValue < 1) turnValue = 1;
             if (turnValue > 4) turnValue = 4;
             document.getElementById('val-turn').innerText = turnValue;
             saveTrackerState();
+
+            if (turnValue !== prevTurn) {
+                clearGameCheckpoints();
+            }
         }
 
         function getPlayerTotal(playerNum) {
