@@ -199,6 +199,14 @@
     {
       "name": "Wolf Scouts",
       "path": "factions/wolf_scouts_peqm4j54jo_qebzpvsikv.json"
+    },
+    {
+      "name": "Hernkyn Yaegirs",
+      "path": "factions/hernkyn_yaegirs_d0yqfyo42x_eyptbnkebb.json"
+    },
+    {
+      "name": "Inquisitorial Agents",
+      "path": "factions/eng_02_12_kt_team_rules_inquisitorial_agents.json"
     }
   ]
 }
