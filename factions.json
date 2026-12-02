@@ -187,6 +187,18 @@
     {
       "name": "Pathfinders",
       "path": "factions/pathfinders_ug3fvofagp_lttqfgjtmo.json"
+    },
+    {
+      "name": "Imperial Navy Breachers",
+      "path": "factions/imperial_navy_breachers_e8pz95sg80_n949wv0uht.json"
+    },
+    {
+      "name": "Mandrakes",
+      "path": "factions/mandrakes_4r3ce9lvn0_2y6g3camgx.json"
+    },
+    {
+      "name": "Wolf Scouts",
+      "path": "factions/wolf_scouts_peqm4j54jo_qebzpvsikv.json"
     }
   ]
 }
