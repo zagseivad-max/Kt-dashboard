@@ -219,6 +219,18 @@
     {
       "name": "Exodite Dragon Masters",
       "path": "factions/eng_02_12_kt_team_rules_exodite_dragon_masters_keb0dy4o25_yphc7eh2ct.json"
+    },
+    {
+      "name": "Scout Squad",
+      "path": "factions/scout_squad_ypsc7zp9g9_laxgtgda9k.json"
+    },
+    {
+      "name": "Warpcoven",
+      "path": "factions/warpcoven_i14kodeunw_u2jzvy7oef.json"
+    },
+    {
+      "name": "Chaos Cult",
+      "path": "factions/eng_02_12_kt_team_rules_chaos_cult_klbi4z9dd8_w1mltgicbg.json"
     }
   ]
 }
