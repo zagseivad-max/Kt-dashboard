@@ -167,6 +167,14 @@
     {
       "name": "Chaos Cult",
       "path": "factions/chaos_cult_dvssv655ai_x7y0cwumij.json"
+    },
+    {
+      "name": "Angels of Death",
+      "path": "factions/eng_26_08_killteam_angels_of_death.json"
+    },
+    {
+      "name": "Celestian Insidiants",
+      "path": "factions/celestian_insidiants_2wtrtziyjq_qp4yglgiek.json"
     }
   ]
 }

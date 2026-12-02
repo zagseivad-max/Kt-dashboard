@@ -1,0 +1,741 @@
+{
+  "factionName": "Angels of Death",
+  "archetypes": [
+    "Security",
+    "Seek & Destroy"
+  ],
+  "operativeSelection": [
+    "1 Angel of Death operative selected from the following list: Assault Intercessor Sergeant with one option from each of the following (Hand flamer or heavy bolt pistol; Chainsword, power fist, power weapon or thunder hammer) or Plasma pistol and chainsword; Intercessor Sergeant with one option from each of the following (Auto bolt rifle, bolt rifle or stalker bolt rifle; Chainsword, fists, power fist, power weapon or thunder hammer); Space Marine Captain",
+    "5 Angel of Death operatives selected from the following list: Assault Intercessor Grenadier; Assault Intercessor Warrior; Eliminator Sniper; Heavy Intercessor Gunner; Intercessor Gunner with auxiliary grenade launcher and one of the following options (Auto bolt rifle and fists; Bolt rifle and fists; Stalker bolt rifle and fists); Intercessor Warrior with one of the following options (Auto bolt rifle and fists; Bolt rifle and fists; Stalker bolt rifle and fists)",
+    "Other than Warrior operatives, your kill team can only include each operative on this list once."
+  ],
+  "rules": [
+    {
+      "id": "op_space_marine_captain",
+      "category": "Operatives",
+      "title": "Space Marine Captain",
+      "subtitle": "Leader Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Plasma pistol (standard)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Range 8\", Piercing 1"
+        },
+        {
+          "name": "Plasma pistol (supercharge)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Range 8\", Hot, Lethal 5+, Piercing 1"
+        },
+        {
+          "name": "Power fist",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "5/7",
+          "rules": "Brutal"
+        }
+      ],
+      "rules": [
+        "<b>Heroic Leader:</b> Once per turning point, you can do one of the following: Use a firefight ploy for 0CP if this is the specified Angel of Death operative (excluding Command Re-roll). Use the Combat Doctrine strategy ploy when you activate a friendly Angel of Death operative if this operative is in the killzone and isn't within control range of enemy operatives (pay its CP cost as normal). Note that you cannot do so if you've already used that ploy during this turning point. Use the Adjust Doctrine firefight ploy for 0CP if this operative is in the killzone and isn't within control range of enemy operatives.",
+        "<b>Iron Halo:</b> Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage."
+      ],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, LEADER, SPACE MARINE CAPTAIN"
+    },
+    {
+      "id": "op_assault_intercessor_sergeant",
+      "category": "Operatives",
+      "title": "Assault Intercessor Sergeant",
+      "subtitle": "Leader Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Hand flamer",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "3/3",
+          "rules": "Range 6\", Saturate, Torrent 1\""
+        },
+        {
+          "name": "Heavy bolt pistol",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Range 8\", Piercing Crits 1"
+        },
+        {
+          "name": "Plasma pistol (standard)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Range 8\", Piercing 1"
+        },
+        {
+          "name": "Plasma pistol (supercharge)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Range 8\", Hot, Lethal 5+, Piercing 1"
+        },
+        {
+          "name": "Chainsword",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        },
+        {
+          "name": "Power fist",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "5/7",
+          "rules": "Brutal"
+        },
+        {
+          "name": "Power weapon",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/6",
+          "rules": "Lethal 5+"
+        },
+        {
+          "name": "Thunder hammer",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "5/6",
+          "rules": "Shock, Stun"
+        }
+      ],
+      "rules": [
+        "<b>Doctrine Warfare:</b> You can do each of the following once per battle: When you would use the Combat Doctrine strategy ploy and then select Assault, if this operative is in the killzone, it costs you 0CP. When you would use the Combat Doctrine strategy ploy and then select Tactical, if this operative is in the killzone, it costs you 0CP.",
+        "<b>Chapter Veteran:</b> At the end of the Select Operatives step, if this operative is selected for deployment, select one additional Chapter Tactic for it to have for the battle. Unlike primary and secondary Chapter Tactics, you don't have to select the same one for each battle in a campaign or tournament."
+      ],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, LEADER, ASSAULT INTERCESSOR, SERGEANT"
+    },
+    {
+      "id": "op_intercessor_sergeant",
+      "category": "Operatives",
+      "title": "Intercessor Sergeant",
+      "subtitle": "Leader Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Auto bolt rifle",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Torrent 1\""
+        },
+        {
+          "name": "Bolt rifle",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Piercing Crits 1"
+        },
+        {
+          "name": "Stalker bolt rifle (heavy)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Heavy (Dash only), Lethal 5+, Piercing Crits 1"
+        },
+        {
+          "name": "Stalker bolt rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Chainsword",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        },
+        {
+          "name": "Fists",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Power fist",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "5/7",
+          "rules": "Brutal"
+        },
+        {
+          "name": "Power weapon",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/6",
+          "rules": "Lethal 5+"
+        },
+        {
+          "name": "Thunder hammer",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "5/6",
+          "rules": "Shock, Stun"
+        }
+      ],
+      "rules": [
+        "<b>Doctrine Warfare:</b> You can do each of the following once per battle: When you would use the Combat Doctrine strategy ploy and then select Devastator, if this operative is in the killzone, it costs you 0CP. When you would use the Combat Doctrine strategy ploy and then select Tactical, if this operative is in the killzone, it costs you 0CP.",
+        "<b>Chapter Veteran:</b> At the end of the Select Operatives step, if this operative is selected for deployment, select one additional Chapter Tactic for it to have for the battle. Unlike primary and secondary Chapter Tactics, you don't have to select the same one for each battle in a campaign or tournament."
+      ],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, LEADER, INTERCESSOR, SERGEANT"
+    },
+    {
+      "id": "op_assault_intercessor_grenadier",
+      "category": "Operatives",
+      "title": "Assault Intercessor Grenadier",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "14"
+      },
+      "weapons": [
+        {
+          "name": "Heavy bolt pistol",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Range 8\", Piercing Crits 1"
+        },
+        {
+          "name": "Chainsword",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Grenadier:</b> This operative can use frag and krak grenades (see universal equipment). Doing so doesn't count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it's doing so, improve the Hit stat of that weapon by 1."
+      ],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, ASSAULT INTERCESSOR, GRENADIER"
+    },
+    {
+      "id": "op_assault_intercessor_warrior",
+      "category": "Operatives",
+      "title": "Assault Intercessor Warrior",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "14"
+      },
+      "weapons": [
+        {
+          "name": "Heavy bolt pistol",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Range 8\", Piercing Crits 1"
+        },
+        {
+          "name": "Chainsword",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        }
+      ],
+      "rules": [],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, ASSAULT INTERCESSOR, WARRIOR"
+    },
+    {
+      "id": "op_heavy_intercessor_gunner",
+      "category": "Operatives",
+      "title": "Heavy Intercessor Gunner",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "5\"",
+        "Save": "3+",
+        "Wounds": "18"
+      },
+      "weapons": [
+        {
+          "name": "Bolt pistol",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "Heavy bolter (focused)",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Piercing Crits 1"
+        },
+        {
+          "name": "Heavy bolter (sweeping)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Piercing Crits 1, Torrent 1\""
+        },
+        {
+          "name": "Fists",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        }
+      ],
+      "rules": [],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, HEAVY INTERCESSOR, GUNNER"
+    },
+    {
+      "id": "op_intercessor_gunner",
+      "category": "Operatives",
+      "title": "Intercessor Gunner",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "14"
+      },
+      "weapons": [
+        {
+          "name": "Auto bolt rifle",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Torrent 1\""
+        },
+        {
+          "name": "Auxiliary grenade launcher (frag)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "2/4",
+          "rules": "Blast 2\""
+        },
+        {
+          "name": "Auxiliary grenade launcher (krak)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Piercing 1"
+        },
+        {
+          "name": "Bolt rifle",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Piercing Crits 1"
+        },
+        {
+          "name": "Stalker bolt rifle (heavy)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Heavy (Dash only), Lethal 5+, Piercing Crits 1"
+        },
+        {
+          "name": "Stalker bolt rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Fists",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        }
+      ],
+      "rules": [],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, INTERCESSOR, GUNNER"
+    },
+    {
+      "id": "op_intercessor_warrior",
+      "category": "Operatives",
+      "title": "Intercessor Warrior",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "3+",
+        "Wounds": "14"
+      },
+      "weapons": [
+        {
+          "name": "Auto bolt rifle",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Torrent 1\""
+        },
+        {
+          "name": "Bolt rifle",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Piercing Crits 1"
+        },
+        {
+          "name": "Stalker bolt rifle (heavy)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Heavy (Dash only), Lethal 5+, Piercing Crits 1"
+        },
+        {
+          "name": "Stalker bolt rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Fists",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        }
+      ],
+      "rules": [],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, INTERCESSOR, WARRIOR"
+    },
+    {
+      "id": "op_eliminator_sniper",
+      "category": "Operatives",
+      "title": "Eliminator Sniper",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "7\"",
+        "Save": "3+",
+        "Wounds": "12"
+      },
+      "weapons": [
+        {
+          "name": "Bolt pistol",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "Bolt sniper rifle (executioner)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "3/4",
+          "rules": "Heavy (Dash only), Saturate, Seek Light, Silent"
+        },
+        {
+          "name": "Bolt sniper rifle (hyperfrag)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "2/4",
+          "rules": "Blast 1\", Heavy (Dash only), Silent"
+        },
+        {
+          "name": "Bolt sniper rifle (mortis)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Heavy (Dash only), Piercing 1, Silent"
+        },
+        {
+          "name": "Fists",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Camo Cloak:</b> Whenever an operative is shooting this operative, ignore the Saturate weapon rule. This operative has the Stealthy Chapter Tactic. If you selected that Chapter Tactic, you can do both of its options (i.e. retain two cover saves - one normal and one critical success).",
+        "<b>Optics (1AP):</b> Until the start of this operative's next activation, whenever it's shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "ANGEL OF DEATH, IMPERIUM, ADEPTUS ASTARTES, ELIMINATOR, SNIPER"
+    },
+    {
+      "id": "fac_astartes",
+      "category": "Faction Rules",
+      "title": "Astartes",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "During each friendly Angel of Death operative's activation, it can perform either two Shoot actions or two Fight actions. If it's two Shoot actions, a bolt weapon must be selected for at least one of them, and if it's a bolt sniper rifle or heavy bolter, 1 additional AP must be spent for the second action if both actions are using that weapon.",
+        "Each friendly Angel of Death operative can counteract regardless of its order."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_aggressive",
+      "category": "Faction Rules",
+      "title": "Aggressive",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "This operative's melee weapons have the Rending weapon rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_dueller",
+      "category": "Faction Rules",
+      "title": "Dueller",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever this operative is fighting or retaliating, each of your normal successes can block one unresolved critical success (unless the enemy operative's weapon has the Brutal weapon rule)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_resolute",
+      "category": "Faction Rules",
+      "title": "Resolute",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "You can ignore any changes to this operative's APL stat and it isn't affected by enemy operatives' Shock weapon rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_stealthy",
+      "category": "Faction Rules",
+      "title": "Stealthy",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn't cumulative with improved cover saves from Vantage terrain."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_mobile",
+      "category": "Faction Rules",
+      "title": "Mobile",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "This operative can perform the Fall Back action for 1 less AP.",
+        "This operative can perform the Charge action while within control range of an enemy operative, and can leave that operative's control range to do so (but then normal requirements for that move apply)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_hardy",
+      "category": "Faction Rules",
+      "title": "Hardy",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an operative is shooting this operative, defence dice results of 5+ are critical successes."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_sharpshooter",
+      "category": "Faction Rules",
+      "title": "Sharpshooter",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever this operative is shooting during an activation in which it hasn't performed the Charge, Fall Back or Reposition action, its bolt weapons have the Accurate 1 and Severe weapon rules."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_chapter_tactics_siege_specialist",
+      "category": "Faction Rules",
+      "title": "Siege Specialist",
+      "subtitle": "Chapter Tactic",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "This operative's ranged weapons have the Saturate weapon rule. Whenever this operative is fighting or retaliating, enemy operatives cannot assist."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_combat_doctrine",
+      "category": "Strategy Ploys",
+      "title": "Combat Doctrine",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Select one Combat Doctrine from those presented below. Whenever a friendly Angel of Death operative is X, its weapons have the Balanced weapon rule. X is the Combat Doctrine you selected. Devastator Doctrine: Shooting an operative more than 6\" from it. Tactical Doctrine: Shooting an operative within 6\" of it. Assault Doctrine: Fighting or retaliating."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_and_they_shall_know_no_fear",
+      "category": "Strategy Ploys",
+      "title": "And They Shall Know No Fear",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "You can ignore any changes to the stats of friendly Angel of Death operatives from being injured (including their weapons' stats)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_adaptive_tactics",
+      "category": "Strategy Ploys",
+      "title": "Adaptive Tactics",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Change your secondary Chapter Tactic. Note this ploy only lasts until the end of the turning point, at which point your original secondary Chapter Tactic returns."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_indomitus",
+      "category": "Strategy Ploys",
+      "title": "Indomitus",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an operative is shooting a friendly Angel of Death operative, if you roll two or more fails, you can discard one of them to retain another as a normal success instead."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_adjust_doctrine",
+      "category": "Firefight Ploys",
+      "title": "Adjust Doctrine",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy during a friendly Angel of Death operative's activation, before or after it performs an action. If you've used the Combat Doctrine strategy ploy during this turning point, change the Combat Doctrine you selected."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_transhuman_physiology",
+      "category": "Firefight Ploys",
+      "title": "Transhuman Physiology",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when an operative is shooting a friendly Angel of Death operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_shock_assault",
+      "category": "Firefight Ploys",
+      "title": "Shock Assault",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when a friendly Angel of Death operative is performing the Fight action during an activation in which it performed the Charge action, at the start of the Resolve Attack Dice step. Until the end of that action: Its melee weapon has the Shock weapon rule. The first time you strike during that sequence, inflict 1 additional damage (to a maximum of 7)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_wrath_of_vengeance",
+      "category": "Firefight Ploys",
+      "title": "Wrath Of Vengeance",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when a friendly Angel of Death operative is counteracting. It can perform an additional 1AP action for free during that counteraction, but both actions must be different."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_purity_seals",
+      "category": "Faction Equipment",
+      "title": "Purity Seals",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when a friendly Angel of Death operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_chapter_reliquaries",
+      "category": "Faction Equipment",
+      "title": "Chapter Reliquaries",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "You can use the Wrath of Vengeance firefight ploy for 0CP if the specified friendly operative has an Engage order."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_tilting_shields",
+      "category": "Faction Equipment",
+      "title": "Tilting Shields",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when a friendly Angel of Death operative is fighting or retaliating, after your opponent rolls their attack dice, but before re-rolls, you can use this rule. If you do, your opponent cannot retain attack dice results of less than 6 as critical successes during that sequence (e.g. as a result of the Lethal, Rending or Severe weapon rules)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_auspex",
+      "category": "Faction Equipment",
+      "title": "Auspex",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when a friendly Angel of Death operative performs the Shoot action and you're selecting a valid target, you can use this rule. If you do, until the end of the activation/counteraction, enemy operatives within 8\" of that friendly operative cannot be obscured."
+      ],
+      "keywords": null
+    }
+  ]
+}
