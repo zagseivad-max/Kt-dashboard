@@ -1,0 +1,693 @@
+{
+  "factionName": "Ratlings",
+  "archetypes": [
+    "Security",
+    "Infiltration"
+  ],
+  "operativeSelection": [
+    "1 RATLING FIXER operative with one of the following options: Battle rifle; fists or Sniper rifle; fists.",
+    "10 RATLING operatives selected from the following list: BATTLEMUTT, BULLGRYN with one option from each of the following (Grenadier gauntlet or power maul, Brute shield or slabshield), OGRYN, BIG SHOT, BOMBER, HARDBIT, RAIDER, SNEAK, SNIPER, SPOTTER, STASHMASTER, VOX-THIEF.",
+    "Other than BULLGRYN, OGRYN and SNIPER operatives, your kill team can only include each operative on this list once.",
+    "You cannot select more than three of these operatives combined. Up to three times, instead of selecting one of these operatives, you can select one RATLING ploy to cost you 0CP for the battle."
+  ],
+  "rules": [
+    {
+      "id": "fac_scarper",
+      "category": "Faction Rules",
+      "title": "Scarper",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Scarper:</b> Despite their small stature, Ratlings are fleet of foot, using their speed and agility to outpace and evade their foes.",
+        "After each enemy operative's activation, before the next operative is activated, one friendly RATLING operative (excluding BULLGRYN, OGRYN and SNEAK) can perform a free Dash action, but it cannot end that move within 3\" of an enemy operative unless it's not visible to every enemy operative when it ends that move.",
+        "Each friendly operative can only do this once per turning point, and cannot do so after the final activation of the turning point."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM"
+    },
+    {
+      "id": "ploy_sniper_positions",
+      "category": "Strategy Ploys",
+      "title": "Sniper Positions",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Sniper Positions:</b> Ratlings spend hours or even days selecting vantage points, ensuring that any position they take affords them effective cover and clear sight lines from which to pick off the advancing foe.",
+        "Whenever a friendly RATLING operative is more than 6\" from enemy operatives and within 1\" of Heavy terrain, the stationary profile of its rifle (if any) has the Silent weapon rule."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "ploy_crack_shots",
+      "category": "Strategy Ploys",
+      "title": "Crack Shots",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Crack Shots:</b> It is said that a Ratling can put a bullet through an opponent's eye socket from more than a thousand yards away.",
+        "Whenever a friendly RATLING operative is shooting an enemy operative more than 6\" from it, if that friendly operative hasn't performed the Charge, Fall Back or Reposition action during the activation, or if it's a counteraction, its rifle (if any) has the Balanced weapon rule. Note that operative isn't restricted from performing those actions after shooting."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "ploy_shifty",
+      "category": "Strategy Ploys",
+      "title": "Shifty",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Shifty:</b> Small of stature and well used to hiding from larger foes, Ratlings use terrain and shadow to their advantage.",
+        "Whenever a friendly RATLING operative (excluding OGRYN or BULLGRYN) has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\"."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "ploy_frontline_assault",
+      "category": "Strategy Ploys",
+      "title": "Frontline Assault",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Frontline Assault:</b> Ogryns are brutish, muscular soldiers who are most effective when deployed as close combat troops.",
+        "Whenever a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative within your opponent's territory or within 3\" of an objective marker is shooting, fighting or retaliating, its weapons have the Balanced weapon rule."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "ploy_survival_instincts",
+      "category": "Firefight Ploys",
+      "title": "Survival Instincts",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Survival Instincts:</b> Lacking physical strength and fortitude, Ratlings rely upon their reflexes and natural instincts to save themselves from harm.",
+        "Use this firefight ploy when an enemy operative is shooting against or fighting against a friendly RATLING operative (excluding OGRYN or BULLGRYN) and you're allocating a dice to block. If it's a normal success, it can block one unresolved critical success; if it's a critical success, it can block two unresolved successes (normal or critical)."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "ploy_sharpshot",
+      "category": "Firefight Ploys",
+      "title": "Sharpshot",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Sharpshot:</b> Ratlings can pick out enemies in the thick of even the most chaotic battles. Many soldiers have been saved from certain death by their precise fire.",
+        "Use this firefight ploy when a friendly RATLING operative is performing the Shoot action with a rifle and you're selecting a valid target. Having other friendly RATLING operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "ploy_larcenous",
+      "category": "Firefight Ploys",
+      "title": "Larcenous",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Larcenous:</b> Their diminutive size and gift for stealth makes Ratlings naturally skilled thieves.",
+        "Use this firefight ploy during a friendly RATLING operative's activation (excluding OGRYN or BULLGRYN). Until the end of that activation, that operative doesn't have to control a marker to perform the Pick Up Marker or mission actions that usually require this (this takes precedence over that action's conditions - it only needs to contest the marker), and having an enemy operative within its control range doesn't prevent it from doing so."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "ploy_shoot_and_hide",
+      "category": "Firefight Ploys",
+      "title": "Shoot And Hide",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Shoot And Hide:</b> A sniper is vulnerable once their position has been detected, thus Ratling sharpshooters are constantly sneaking away.",
+        "Use this firefight ploy after a friendly RATLING operative that has an Engage order performs the Shoot action with a rifle. If it's more than 3\" from enemy operatives, or not visible to every enemy operative, you can change its order to Conceal.",
+        "Alternatively, use this firefight ploy when a friendly RATLING operative is on Vantage terrain and is shooting. During that action, you can ignore ramparts less than 2\" tall within its control range when determining visibility."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "eq_purloined_rations",
+      "category": "Faction Equipment",
+      "title": "Purloined Rations",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Purloined Rations:</b> Ratlings have a well-earned reputation for greed. No field kitchen is safe from their thieving hands.",
+        "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you've rolled your attack dice, you can use this rule if you haven't used the Lucky Round equipment during this activation. If you do, improve the Hit stat of its rifle by 1 until the end of that sequence."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "eq_lucky_round",
+      "category": "Faction Equipment",
+      "title": "Lucky Round",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Lucky Round:</b> Superstitious by nature, many Ratlings hold back a lucky round with which to target a large or powerful foe.",
+        "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you've rolled your attack dice, you can use this rule. If you do, that weapon has the Severe weapon rule until the end of that sequence."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "eq_stolen_goods",
+      "category": "Faction Equipment",
+      "title": "Stolen Goods",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Stolen Goods:</b> Ratlings are notoriously light-fingered, capable of seizing intel and equipment from under the noses of their foes.",
+        "At the end of the Select Operatives step, roll one D3. If the result is 1, you lose 1CP. If the result is 2, you gain 1CP. If the result is 3, your opponent loses 1CP."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "eq_improvised_armour",
+      "category": "Faction Equipment",
+      "title": "Improvised Armour",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "<b>Improvised Armour:</b> Such is the size of Ogryns that precious little standard-issue armour fits their bulky frames.",
+        "Whenever an operative is shooting a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative, defence dice results of 5+ are critical successes."
+      ],
+      "keywords": "RATLING"
+    },
+    {
+      "id": "op_ratling_fixer",
+      "category": "Operatives",
+      "title": "Ratling Fixer",
+      "subtitle": "Leader Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "7"
+      },
+      "weapons": [
+        {
+          "name": "Battle rifle",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Heavy"
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Munitorum Contacts:</b> You can select one additional equipment option.",
+        "<b>Target Designation:</b> STRATEGIC GAMBIT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly RATLING operative is shooting that enemy operative with a rifle, that weapon has the Lethal 5+ weapon rule."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, LEADER, FIXER"
+    },
+    {
+      "id": "op_ratling_battlemutt",
+      "category": "Operatives",
+      "title": "Ratling Battlemutt",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "4"
+      },
+      "weapons": [
+        {
+          "name": "Bite",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "2/4",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Early Warning:</b> Once per turning point, after an enemy operative performs an action in which it moves or is set up, you can interrupt that activation/counteraction to use this rule. If you do, each friendly RATLING operative (excluding OGRYN and BULLGRYN) within 6\" of this operative and within 2\" of that enemy operative can immediately perform a free Dash or Fall Back action in an order of your choice (choose separately for each), but it cannot move more than 3\" during that action. In either case, each one cannot end that move within 2\" of an enemy operative unless it's not visible to every enemy operative when it ends that move (if this isn't possible for an operative, it cannot move).",
+        "<b>Beast:</b> This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight and Reposition. It cannot use any weapons that aren't on its datacard."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, BATTLEMUTT"
+    },
+    {
+      "id": "op_bullgryn",
+      "category": "Operatives",
+      "title": "Bullgryn",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "4+",
+        "Wounds": "16"
+      },
+      "weapons": [
+        {
+          "name": "Grenadier gauntlet",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "3/5",
+          "rules": "Blast 2\""
+        },
+        {
+          "name": "Power maul",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/6",
+          "rules": "Shock"
+        },
+        {
+          "name": "Brute shield",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Slabshield",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "3/4",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Shield:</b> If this operative has a slabshield, it has a 3+ Save stat; if it has a brute shield, whenever it's fighting or retaliating, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+        "<b>Brute:</b> Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it's visible), it doesn't remove its cover save (if any).",
+        "<b>Slow-witted:</b> You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch)."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, BULLGRYN"
+    },
+    {
+      "id": "op_ogryn",
+      "category": "Operatives",
+      "title": "Ogryn",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "16"
+      },
+      "weapons": [
+        {
+          "name": "Ripper gun",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Range 8\", Punishing"
+        },
+        {
+          "name": "Bayonet",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Bayonet Charge:</b> Whenever this operative finishes moving during the Charge action, you can inflict D3+1 damage on one enemy operative within its control range.",
+        "<b>Brute:</b> Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it's visible), it doesn't remove its cover save (if any).",
+        "<b>Slow-witted:</b> You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch)."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, OGRYN"
+    },
+    {
+      "id": "op_ratling_big_shot",
+      "category": "Operatives",
+      "title": "Ratling Big Shot",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Tankstopper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/4",
+          "rules": "Devastating 1, Heavy (Dash only), Piercing 1"
+        },
+        {
+          "name": "Tankstopper rifle (stationary)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "4/2",
+          "rules": "Devastating 4, Heavy, Piercing 1, Severe"
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, BIG SHOT"
+    },
+    {
+      "id": "op_ratling_bomber",
+      "category": "Operatives",
+      "title": "Ratling Bomber",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "4+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Explosive arsenal",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Range 3\", Blast 1\", Heavy (Reposition only), Limited 1, Piercing 1, Saturate"
+        },
+        {
+          "name": "Sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Heavy"
+        },
+        {
+          "name": "Bionic arm",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Tripwire:</b> When setting up equipment before the battle, you can set up to two of your Tripwire markers up wholly within your territory and more than 2\" from other markers, access points and Accessible terrain. The first time that marker is within an enemy operative's control range, remove that marker, subtract 1 from that operative's APL stat until the end of its next activation and end its action (if any), even if that action's effects aren't fulfilled. If it cannot be placed, move it the minimum amount to do so.",
+        "<b>Mine:</b> Mines you select from universal equipment inflict 2D3+3 damage instead, and friendly RATLING operatives (excluding OGRYN and BULLGRYN) are ignored for your mines' effects (i.e. they cannot trigger or take damage from them). This takes precedence over the normal mines rules."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, BOMBER"
+    },
+    {
+      "id": "op_ratling_hardbit",
+      "category": "Operatives",
+      "title": "Ratling Hardbit",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Battle rifle",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Combat knife",
+          "atk": "3",
+          "hit": "3+",
+          "dmg": "3/5",
+          "rules": "Balanced"
+        }
+      ],
+      "rules": [
+        "<b>Hunter:</b> This operative can perform the Charge action while it has a Conceal order. If it does so during its activation, until the end of that activation, add 1 to the Atk stat of its combat knife and that melee weapon has the Brutal weapon rule.",
+        "<b>Lie in Wait:</b> Whenever this operative is retaliating while Light or Heavy terrain is within its control range, you resolve the first attack dice (i.e. defender instead of attacker)."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, HARDBIT"
+    },
+    {
+      "id": "op_ratling_raider",
+      "category": "Operatives",
+      "title": "Ratling Raider",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Suppressed sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Silent"
+        },
+        {
+          "name": "Suppressed sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 2, Heavy, Silent"
+        },
+        {
+          "name": "Dagger",
+          "atk": "3",
+          "hit": "4+",
+          "dmg": "2/3",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>SLINGSHOT (1AP):</b> Select a point on a terrain feature; that point must be visible to and within 6\" of this operative. Remove this operative from the killzone and set it back up in a location it can be placed wholly within 6\" horizontally of that point, not within control range of enemy operatives, and with that point visible to it. This action is treated as a Reposition action. This operative cannot perform this action while within control range of an enemy operative, or during an activation in which it performed the Charge, Fall Back or Shoot action (or vice versa).",
+        "<b>Grappling Hook:</b> Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically)."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, RAIDER"
+    },
+    {
+      "id": "op_ratling_sneak",
+      "category": "Operatives",
+      "title": "Ratling Sneak",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Suppressed sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": "Silent"
+        },
+        {
+          "name": "Suppressed sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 2, Heavy, Silent"
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>OPTICS (1AP):</b> Until the start of this operative's next activation, whenever it's shooting, enemy operatives cannot be obscured and the stationary profile of this operative's suppressed sniper rifle has the Lethal 5+ weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+        "<b>Evade:</b> Once per turning point, after an enemy operative performs an action, you can interrupt that activation/counteraction and perform a free Dash action with this operative. Note this operative cannot use the Scarper faction rule (it has this rule instead)."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, SNEAK"
+    },
+    {
+      "id": "op_ratling_sniper",
+      "category": "Operatives",
+      "title": "Ratling Sniper",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "2+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Heavy"
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, SNIPER"
+    },
+    {
+      "id": "op_ratling_spotter",
+      "category": "Operatives",
+      "title": "Ratling Spotter",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Heavy"
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>SPOT (1AP):</b> SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly RATLING operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative's ranged weapons have the Seek Light weapon rule, and that enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, SPOTTER"
+    },
+    {
+      "id": "op_ratling_stashmaster",
+      "category": "Operatives",
+      "title": "Ratling Stashmaster",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Heavy"
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Light-fingered:</b> Once during each of this operative's activations, it can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.",
+        "<b>Well Stocked:</b> If you select an Ammo Cache from universal equipment, you can set up an additional Ammo Cache marker."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, STASHMASTER"
+    },
+    {
+      "id": "op_ratling_vox_thief",
+      "category": "Operatives",
+      "title": "Ratling Vox-Thief",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "5\"",
+        "Save": "5+",
+        "Wounds": "6"
+      },
+      "weapons": [
+        {
+          "name": "Sniper rifle (mobile)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Sniper rifle (stationary)",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Devastating 3, Heavy"
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>INTERCEPT COMMUNICATIONS (1AP):</b> SUPPORT. Select one other friendly RATLING operative visible to and within 6\" of this operative. Until the end of its next activation, add 1 to that operative's APL stat. This operative cannot perform this action while within control range of an enemy operative."
+      ],
+      "keywords": "RATLING, IMPERIUM, ASTRA MILITARUM, VOX-THIEF"
+    }
+  ]
+}

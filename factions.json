@@ -231,6 +231,14 @@
     {
       "name": "Chaos Cult",
       "path": "factions/eng_02_12_kt_team_rules_chaos_cult_klbi4z9dd8_w1mltgicbg.json"
+    },
+    {
+      "name": "Ratlings",
+      "path": "factions/ratlings_mcwb10vhdu_5taehpo65u.json"
+    },
+    {
+      "name": "Elucidian Starstriders",
+      "path": "factions/eng_02_12_kt_team_rules_elucidian_starstriders_3u1zcpujoa_gepamoltkb.json"
     }
   ]
 }
