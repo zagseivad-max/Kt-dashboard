@@ -239,6 +239,14 @@
     {
       "name": "Elucidian Starstriders",
       "path": "factions/eng_02_12_kt_team_rules_elucidian_starstriders_3u1zcpujoa_gepamoltkb.json"
+    },
+    {
+      "name": "Brood Brothers",
+      "path": "factions/brood_brothers_zwwvkzz8wq_qhbgw1izoi.json"
+    },
+    {
+      "name": "Nobz Mob",
+      "path": "factions/nobz_mob_vlroswi1qu_kypyw8wxyg.json"
     }
   ]
 }

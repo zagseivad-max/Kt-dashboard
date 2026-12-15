@@ -1,0 +1,651 @@
+{
+  "factionName": "Nobz Mob",
+  "archetypes": [
+    "Seek & Destroy",
+    "Security"
+  ],
+  "operativeSelection": [
+    "1 NOBZ MOB KILLA BOSS operative with one option from each of the following: Kustom choppa or power klaw; Kombi-rokkit or kustom shoota. Or the following option: Kustom big shoota; gitstikka",
+    "1 NOBZ MOB BOMB GROT operative",
+    "1 NOBZ MOB GUN GROT operative",
+    "1 NOBZ MOB KNIFE GROT operative",
+    "4 NOBZ MOB operatives selected from the following list: BOSS NOB with one option from each of the following (Kustom choppa or power klaw, Kombi-rokkit or kustom shoota), DAKKA BOSS, HACKA BOSS, KLAW BOSS, KLOBBER BOSS with one of the following options (Kombi-rokkit; gobsmakka, Kustom shoota; gobsmakka), SKORCHA BOSS",
+    "Other than BOSS NOB operatives, your kill team can only include each operative on this list once."
+  ],
+  "rules": [
+    {
+      "id": "fac_might_makes_right",
+      "category": "Faction Rules",
+      "title": "Might Makes Right",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Each friendly NOBZ MOB operative (excluding GROT) can perform two Fight actions during each of their activations.",
+        "Whenever damage would be inflicted on a friendly NOBZ MOB operative (excluding GROT), or when you collect your attack or defence dice for it, you can do each of the following: If it has a Conceal order, you can change it to Engage. It can gain one of your Riled tokens (if it doesn’t already have one).",
+        "Whenever damage is inflicted on a friendly NOBZ MOB operative that has an Engage order (excluding from the Devastating weapon rule and Critical Dmg from an attack dice), you can remove its Riled token to ignore D6 of that damage.",
+        "Whenever a friendly NOBZ MOB operative that has an Engage order is fighting or retaliating and you strike, you can remove its Riled token to inflict D3 additional damage.",
+        "An operative cannot gain Riled tokens and have them removed during the same action (or vice versa)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "fac_ammo_runt",
+      "category": "Faction Rules",
+      "title": "Ammo Runt",
+      "subtitle": "Faction Rule",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever a friendly NOBZ MOB GROT operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+        "Whenever a friendly NOBZ MOB operative (excluding GROT) is visible to and within 3\" of a friendly NOBZ MOB GROT operative, that first friendly operative can perform two Shoot actions during each of its activations, but a shoota weapon must be selected for at least one of them.",
+        "A shoota weapon is any ranged weapon (or weapon profile) that includes 'shoota' in its name, e.g. kustom shoota, kombi-rokkit (shoota), etc. Note that the kombi-rokkit (rokkit) profile is not a shoota weapon."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_dakka_dakka_dakka",
+      "category": "Strategy Ploys",
+      "title": "Dakka! Dakka! Dakka!",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Friendly NOBZ MOB operatives’ ranged weapons have the Punishing weapon rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_waaagh",
+      "category": "Strategy Ploys",
+      "title": "Waaagh!",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Friendly NOBZ MOB operatives’ melee weapons have the Balanced weapon rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_get_stuck_in",
+      "category": "Strategy Ploys",
+      "title": "Get Stuck In",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "One friendly NOBZ MOB operative that has an Engage order (excluding GROT) can immediately perform one of the following free actions: Fight, Hack (HACKA BOSS only), Klobber (KLOBBER BOSS only)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_orks_is_never_beaten",
+      "category": "Strategy Ploys",
+      "title": "Orks Is Never Beaten",
+      "subtitle": "Strategy Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an operative is shooting a friendly NOBZ MOB operative (excluding GROT):",
+        "For each attack dice that’s retained without rolling it during that sequence, you can retain one of your defence dice without rolling as the same kind of success (i.e. normal or critical). Include retained cover saves in this count, and you cannot retain more dice than you collected.",
+        "For each attack dice that’s re-rolled during that sequence, you can re-roll one of your defence dice.",
+        "For each failed attack dice that’s retained as a success during that sequence (e.g. as a result of the Punishing weapon rule), you can retain one of your fails as the same kind of success (i.e. normal or critical)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_up_for_a_scrap",
+      "category": "Firefight Ploys",
+      "title": "Up For A Scrap",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy at the end of an enemy operative’s Fight or Shoot action in which damage was inflicted on a friendly NOBZ MOB operative (excluding GROT) without incapacitating it. If that friendly operative has an Engage order and is visible to and within 2\" of that enemy operative, inflict D3+1 damage on that enemy operative."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_lucky_grot",
+      "category": "Firefight Ploys",
+      "title": "Lucky Grot",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy after rolling your attack or defence dice for a friendly NOBZ MOB GROT operative, before you re-roll any of them. You can change one of those dice to match the result of another in that sequence (including your opponent’s), then you must discard all of your fails (they cannot be re-rolled or retained as a success if they aren’t, e.g. as a result of the Punishing weapon rule)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_duff_up",
+      "category": "Firefight Ploys",
+      "title": "Duff Up",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy when a friendly NOBZ MOB operative (excluding GROT) is fighting, at the end of the Roll Attack Dice step. Players cannot block during that sequence."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "ploy_ere_we_go",
+      "category": "Firefight Ploys",
+      "title": "'Ere We Go!",
+      "subtitle": "Firefight Ploy",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Use this firefight ploy during a friendly NOBZ MOB operative’s activation (excluding GROT), after it’s performed the Charge action and incapacitated an enemy operative during the Fight action, and is no longer within control range of enemy operatives. That friendly operative can immediately perform a free Charge action using any remaining move distance it had from that first Charge action. That operative can perform two Charge actions during its activation to do so. The operative cannot have performed any other actions during this activation (but can do so after resolving the free Charge action)."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_bosspoles",
+      "category": "Faction Equipment",
+      "title": "Bosspoles",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "You can ignore any changes to the APL stat of friendly NOBZ MOB operatives and the Hit stat of their weapons cannot be worse than 5+. This excludes GROT operatives."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_skav_squig",
+      "category": "Faction Equipment",
+      "title": "Skav Squig",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Whenever an enemy operative is activated while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), you can use this rule. If you do, roll one D6. If the result is higher than that enemy operative’s APL stat, subtract 1 from its APL stat until the end of that activation and you cannot use this rule for the rest of the battle."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_mek_speshul",
+      "category": "Faction Equipment",
+      "title": "Mek Speshul",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Once per turning point, when a friendly NOBZ MOB operative performs the Shoot action and you select a shoota weapon (excluding kustom big shoota) or slugga, you can use this rule. If you do: Until the end of that action, add 1 to both Dmg stats of that weapon. For each attack dice you discard as a fail, inflict 1 damage on that operative at the end of that action.",
+        "You cannot use this rule when repeating a shooting sequence using the GUN GROT operative’s Let Me Try Dat One! rule."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "eq_eavy_armour",
+      "category": "Faction Equipment",
+      "title": "'Eavy Armour",
+      "subtitle": "Equipment",
+      "stats": null,
+      "weapons": null,
+      "rules": [
+        "Subtract 1\" from the Move stat of friendly NOBZ MOB operatives and improve their Save stat by 1. This excludes GROT operatives."
+      ],
+      "keywords": null
+    },
+    {
+      "id": "op_killa_boss",
+      "category": "Operatives",
+      "title": "Killa Boss",
+      "subtitle": "Leader Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "16"
+      },
+      "weapons": [
+        {
+          "name": "Kombi-rokkit (rokkit)",
+          "atk": "6",
+          "hit": "5+",
+          "dmg": "4/5",
+          "rules": "Range 8\", Blast 1\", Limited 1"
+        },
+        {
+          "name": "Kombi-rokkit (shoota)",
+          "atk": "5",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Balanced"
+        },
+        {
+          "name": "Kustom big shoota (focused)",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "4/5",
+          "rules": "Ceaseless"
+        },
+        {
+          "name": "Kustom big shoota (sweeping)",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "4/5",
+          "rules": "Ceaseless, Torrent 1\""
+        },
+        {
+          "name": "Kustom shoota",
+          "atk": "5",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Ceaseless"
+        },
+        {
+          "name": "Gitstikka",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        },
+        {
+          "name": "Kustom choppa",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Lethal 5+"
+        },
+        {
+          "name": "Power klaw",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "5/7",
+          "rules": "Brutal, Shock"
+        }
+      ],
+      "rules": [
+        "<b>Stop Mukkin’ About!:</b> SUPPORT. STRATEGIC GAMBIT If this operative is in the killzone. Select one friendly NOBZ MOB operative (excluding GROT) visible to and within 6\" of this operative to gain one of your Riled tokens (if it doesn’t already have one).",
+        "<b>Green Menace:</b> Once per battle you can do one of the following: When this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent). You cannot remove this operative’s Riled token (if any) for either of those dice. When this operative is shooting with a shoota weapon, after rolling your attack dice but before re-rolls, for each success you retain from your first roll, you can collect and roll one additional attack dice; your attack dice cannot be re-rolled or retained as a success if they aren’t during that sequence (e.g. as a result of the Punishing weapon rule)."
+      ],
+      "keywords": "NOBZ MOB, ORK, LEADER, KILLA BOSS"
+    },
+    {
+      "id": "op_boss_nob",
+      "category": "Operatives",
+      "title": "Boss Nob",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Kombi-rokkit (rokkit)",
+          "atk": "6",
+          "hit": "5+",
+          "dmg": "4/5",
+          "rules": "Range 8\", Blast 1\", Limited 1"
+        },
+        {
+          "name": "Kombi-rokkit (shoota)",
+          "atk": "5",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Balanced"
+        },
+        {
+          "name": "Kustom shoota",
+          "atk": "5",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Ceaseless"
+        },
+        {
+          "name": "Kustom choppa",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        },
+        {
+          "name": "Power klaw",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "5/7",
+          "rules": "Brutal, Shock"
+        }
+      ],
+      "rules": [
+        "<b>Kustom:</b> At the end of the Select Operatives step, if one or more of these operatives are selected for deployment, select one of the following weapon rules for their kustom choppas (if any) to have for the battle: Brutal, Lethal 5+, Rending. Note that one selection is made for all friendly NOBZ MOB BOSS NOB operatives."
+      ],
+      "keywords": "NOBZ MOB, ORK, BOSS NOB"
+    },
+    {
+      "id": "op_dakka_boss",
+      "category": "Operatives",
+      "title": "Dakka Boss",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Kustom shootas (focused)",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "3/4",
+          "rules": "Relentless"
+        },
+        {
+          "name": "Kustom shootas (salvo)",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "3/4",
+          "rules": "Salvo*"
+        },
+        {
+          "name": "Kustom shootas (spray)",
+          "atk": "5",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Heavy (Reposition only), Spray*"
+        },
+        {
+          "name": "Fists",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "3/4",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Salvo*:</b> Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+        "<b>Spray*:</b> Select any number of different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against all of them in an order of your choice (roll each sequence separately)."
+      ],
+      "keywords": "NOBZ MOB, ORK, DAKKA BOSS"
+    },
+    {
+      "id": "op_hacka_boss",
+      "category": "Operatives",
+      "title": "Hacka Boss",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Slugga",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "'Uge choppa",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "6/7",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Armoured Up:</b> Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+        "<b>Hack (1AP):</b> Inflict 2D3 damage on each other operative visible to and within 2\" of this operative in an order of your choice (roll separately for each). For the purposes of action restrictions and performing two Fight actions in the Might Makes Right faction rule, this action is treated as a Fight action. This operative cannot perform this action while it has a Conceal order."
+      ],
+      "keywords": "NOBZ MOB, ORK, HACKA BOSS"
+    },
+    {
+      "id": "op_klaw_boss",
+      "category": "Operatives",
+      "title": "Klaw Boss",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Power klaws",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "5/7",
+          "rules": "Brutal, Ceaseless, Shock, Squeeze*"
+        }
+      ],
+      "rules": [
+        "<b>Squeeze*:</b> At the end of the Resolve Attack Dice step, if neither operative in this sequence is incapacitated, you can use this rule. If you do, you and your opponent roll-off, except you roll a number of D6 equal to the number of times you struck with a critical success during this sequence, then select the highest single result. If you win, inflict damage on the enemy operative equal to the difference between the dice results (to a maximum of 6 damage in total per sequence); if it’s a tie (i.e. don’t re-roll ties) or you lose, there’s no effect. Repeat this process until you’ve inflicted 6 damage in total, until you roll the same as your opponent or lower, or until the enemy operative is incapacitated (whichever comes first).",
+        "<b>Grab ’Em:</b> Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, adding 1 to the result for each of the following that are true: That enemy operative has a Wounds stat of 8 or less. This operative has inflicted damage on that enemy operative during the battle with its power klaws. On a 4+, that enemy operative cannot perform that action during that activation/counteraction (the AP spent on it isn’t refunded).",
+        "<b>Klaw Hands:</b> This operative cannot perform any actions other than Breach (Killzone: Tomb World), Charge, Dash, Fall Back, Fight, Operate Hatch and Reposition. It cannot use any weapons that aren’t on its datacard."
+      ],
+      "keywords": "NOBZ MOB, ORK, KLAW BOSS"
+    },
+    {
+      "id": "op_klobber_boss",
+      "category": "Operatives",
+      "title": "Klobber Boss",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Kombi-rokkit (rokkit)",
+          "atk": "6",
+          "hit": "5+",
+          "dmg": "4/5",
+          "rules": "Range 8\", Blast 1\", Limited 1"
+        },
+        {
+          "name": "Kombi-rokkit (shoota)",
+          "atk": "5",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Balanced"
+        },
+        {
+          "name": "Kustom shoota",
+          "atk": "5",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Ceaseless"
+        },
+        {
+          "name": "Gobsmakka",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Shock"
+        }
+      ],
+      "rules": [
+        "<b>’Ard Git:</b> Whenever this operative is fighting or retaliating, Normal and Critical Dmg of 3 or more inflicts 1 less damage on it.",
+        "<b>Klobber (1AP):</b> Select one enemy operative within this operative’s control range. Inflict D3 damage on it and, until the end of its next activation, subtract 1 from its APL stat and it’s klobbered. Whenever an enemy operative is klobbered, friendly operatives can move into and leave its control range, and having only klobbered enemy operatives within their control range doesn’t prevent friendly operatives from performing the Charge, Dash and Reposition action. For the purposes of action restrictions and performing two Fight actions in the Might Makes Right faction rule, this action is treated as a Fight action. This operative cannot perform this action while it has a Conceal order."
+      ],
+      "keywords": "NOBZ MOB, ORK, KLOBBER BOSS"
+    },
+    {
+      "id": "op_skorcha_boss",
+      "category": "Operatives",
+      "title": "Skorcha Boss",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "3",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "15"
+      },
+      "weapons": [
+        {
+          "name": "Big skorcha (burn)",
+          "atk": "5",
+          "hit": "3+",
+          "dmg": "3/3",
+          "rules": "Range 6\", Heavy (Dash only), Saturate, Torrent 0\", Burn*"
+        },
+        {
+          "name": "Big skorcha (focused)",
+          "atk": "5",
+          "hit": "2+",
+          "dmg": "4/4",
+          "rules": "Range 8\", Heavy (Reposition only), Saturate, Torrent 0\""
+        },
+        {
+          "name": "Big skorcha (torrent)",
+          "atk": "5",
+          "hit": "2+",
+          "dmg": "3/3",
+          "rules": "Range 12\", Heavy (Reposition only), Saturate, Torrent 2\""
+        },
+        {
+          "name": "Fuel tank",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": "Blast 2\", Saturate, Kaboom!*"
+        },
+        {
+          "name": "Slugga",
+          "atk": "4",
+          "hit": "5+",
+          "dmg": "3/4",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "Gitstikka",
+          "atk": "4",
+          "hit": "3+",
+          "dmg": "4/5",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Burn*:</b> Don’t select a valid target. Instead, place a 40mm Burn marker wholly within 6\" of this operative, then shoot against each visible operative within its burn zone; they aren’t in cover but can be obscured. Roll each sequence separately in order of closest operative to furthest. The burn zone is the Burn marker and the area between it and this operative. Torrent 0\" means you cannot select secondary targets outside of its burn zone, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule.",
+        "<b>Kaboom!*:</b> This weapon cannot be selected as normal. Instead, if this operative is incapacitated, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with this weapon before it’s removed from the killzone (if necessary, change its order to do so). This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured."
+      ],
+      "keywords": "NOBZ MOB, ORK, SKORCHA BOSS"
+    },
+    {
+      "id": "op_bomb_grot",
+      "category": "Operatives",
+      "title": "Bomb Grot",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "5"
+      },
+      "weapons": [
+        {
+          "name": "Bag of bombs",
+          "atk": "6",
+          "hit": "4+",
+          "dmg": "4/5",
+          "rules": "Range 2\", Blast 2\", Limited 1, Saturate"
+        },
+        {
+          "name": "Slugga",
+          "atk": "4",
+          "hit": "4+",
+          "dmg": "3/4",
+          "rules": "Range 8\""
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Explody Sticks:</b> This operative can use frag and krak grenades (see universal equipment, and note that the Hit stat isn’t improved by this rule, unlike the Grenadier and similar rules on other operatives). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). If this operative performs the Shoot action and its bag of bombs ranged weapon is selected, it loses this rule for the rest of the battle.",
+        "<b>Boom!:</b> If this operative is incapacitated during a battle in which it hasn’t used its bag of bombs, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with its bag of bombs before it’s removed from the killzone (if necessary, change its order to do so). This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured."
+      ],
+      "keywords": "NOBZ MOB, ORK, GROT, BOMB"
+    },
+    {
+      "id": "op_gun_grot",
+      "category": "Operatives",
+      "title": "Gun Grot",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "5"
+      },
+      "weapons": [
+        {
+          "name": "Kombi-rokkit (rokkit)",
+          "atk": "6",
+          "hit": "4+",
+          "dmg": "4/5",
+          "rules": "Range 8\", Blast 1\", Limited 1"
+        },
+        {
+          "name": "Kombi-rokkit (shoota)",
+          "atk": "5",
+          "hit": "4+",
+          "dmg": "3/4",
+          "rules": ""
+        },
+        {
+          "name": "Fists",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/2",
+          "rules": ""
+        }
+      ],
+      "rules": [
+        "<b>Oi! Dat’s Mine!:</b> Whenever this operative performs a Shoot action while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), if you select a weapon from this operative’s datacard to use, inflict 2D3 damage on this operative at the end of that action.",
+        "<b>Let Me Try Dat One!:</b> Once per turning point, after a friendly NOBZ MOB operative (excluding GROT) visible to and within 3\" of this operative performs the Shoot action, but inflicts no damage on enemy operatives during that action, you can use this rule. If you do, repeat that shooting sequence with a kombi-rokkit (shoota) from the NOBZ MOB BOSS NOB operative’s datacard (still apply any relevant rules, e.g. if the operative that’s shooting is injured). Note that repeating the sequence is not an additional Shoot action."
+      ],
+      "keywords": "NOBZ MOB, ORK, GROT, GUN"
+    },
+    {
+      "id": "op_knife_grot",
+      "category": "Operatives",
+      "title": "Knife Grot",
+      "subtitle": "Operative",
+      "stats": {
+        "APL": "2",
+        "Move": "6\"",
+        "Save": "5+",
+        "Wounds": "5"
+      },
+      "weapons": [
+        {
+          "name": "Knife (slash)",
+          "atk": "3",
+          "hit": "5+",
+          "dmg": "1/4",
+          "rules": ""
+        },
+        {
+          "name": "Knife (stab)",
+          "atk": "1",
+          "hit": "2+",
+          "dmg": "2/4",
+          "rules": "Lethal 4+"
+        }
+      ],
+      "rules": [
+        "<b>Sneaky:</b> This operative can move through enemy operatives and move within control range of them. It can perform the Charge action while it has a Conceal order and during the Charge action can leave enemy operatives’ control range. Note that it must still end the move following all requirements for that move.",
+        "<b>Devious Fighter:</b> Whenever this operative is fighting or retaliating, after you strike, you can use this rule (before the next dice is resolved, if any). If you do, end that sequence (any remaining attack dice are discarded) and immediately perform a free Dash or Fall Back action up to 3\" with this operative (then the Fight action ends). This operative can do so even if it’s performed an action that prevents it from performing the Dash or Fall Back action."
+      ],
+      "keywords": "NOBZ MOB, ORK, GROT, KNIFE"
+    }
+  ]
+}
